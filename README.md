@@ -6,20 +6,18 @@
 </picture>
 </a>
 
-<p align="center"><samp>CYBERSECURITY &nbsp; / &nbsp; SOFTWARE ENGINEERING &nbsp; / &nbsp; APPLIED RESEARCH</samp></p>
+<p align="center"><a href="#profile"><img src="assets/crimson/ab-links.svg#nav-profile" width="174" alt="Profile"></a>&nbsp; <a href="#path"><img src="assets/crimson/ab-links.svg#nav-path" width="174" alt="Academic path"></a>&nbsp; <a href="#projects"><img src="assets/crimson/ab-links.svg#nav-projects" width="174" alt="Projects"></a></p>
 
-<p align="center"><a href="#profile"><img src="assets/crimson/ab-nav-profile.svg" width="154" alt="Profile"></a>&nbsp; <a href="#path"><img src="assets/crimson/ab-nav-path.svg" width="154" alt="Academic path"></a>&nbsp; <a href="#projects"><img src="assets/crimson/ab-nav-projects.svg" width="154" alt="Projects"></a></p>
+<p align="center"><a href="#technology"><img src="assets/crimson/ab-links.svg#nav-technology" width="174" alt="Languages &amp; tools"></a>&nbsp; <a href="#publications"><img src="assets/crimson/ab-links.svg#nav-publications" width="174" alt="Publications"></a>&nbsp; <a href="docs/CV.md"><img src="assets/crimson/ab-links.svg#nav-cv" width="174" alt="Research CV"></a></p>
 
-<p align="center"><a href="#technology"><img src="assets/crimson/ab-nav-technology.svg" width="154" alt="Languages &amp; tools"></a>&nbsp; <a href="#publications"><img src="assets/crimson/ab-nav-publications.svg" width="154" alt="Publications"></a>&nbsp; <a href="docs/CV.md"><img src="assets/crimson/ab-nav-cv.svg" width="154" alt="Research CV"></a></p>
-
-<p align="center"><a href="docs/Abdessamad-Bourkibate-Professional-CV.pdf"><img src="assets/crimson/ab-action-professional-cv.svg" width="204" alt="Download professional CV (PDF)"></a></p>
+<p align="center"><a href="docs/Abdessamad-Bourkibate-Professional-CV.pdf"><img src="assets/crimson/ab-links.svg#action-professional-cv" width="174" alt="Download professional CV (PDF)"></a></p>
 
 <a id="profile"></a>
 <h3>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-profile-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-profile-light.svg">
-  <img src="assets/crimson/ab-profile-light.svg" width="1200" alt="01 · Profile & perspective">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-sections.svg#profile-dark">
+  <source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-sections.svg#profile-light">
+  <img src="assets/crimson/ab-sections.svg#profile-light" width="1200" alt="Profile & perspective">
 </picture>
 </h3>
 
@@ -29,18 +27,18 @@ I’m pursuing undergraduate studies in **Computer Science at the University of 
 
 My research spans **reliable machine learning, Wi-Fi sensing, digital privacy, family cybersecurity and education**. I also write about how Islamic legal thought and digital ethics can inform the governance of AI.
 
-Three projects put these questions into practice. **[MIRA-CSI](https://github.com/ABDESSAMAD-BOURKIBATE/mira-csi)** tests how missing Wi-Fi measurements affect predictions. **[AFRICA-ZT-EDU](https://github.com/ABDESSAMAD-BOURKIBATE/AFRICA-ZT-EDU-Reproducible-Research)** examines how schools can share data across borders while protecting students. **[FamilySec-Pro](https://github.com/ABDESSAMAD-BOURKIBATE/FamilySec-Pro)** explores how to flag suspicious links in everyday messages.
+Three projects put these questions into practice. **MIRA-CSI** tests how missing Wi-Fi measurements affect predictions. **AFRICA-ZT-EDU** examines how schools can share data across borders while protecting students. **FamilySec-Pro** explores how to flag suspicious links in everyday messages.
 
 <a id="results"></a>
 <h3>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-results-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-results-light.svg">
-  <img src="assets/crimson/ab-results-light.svg" width="1200" alt="Competition &amp; training">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-sections.svg#results-dark">
+  <source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-sections.svg#results-light">
+  <img src="assets/crimson/ab-sections.svg#results-light" width="1200" alt="Competition &amp; training">
 </picture>
 </h3>
 
-<p><a href="https://tryhackme.com/p/bourkibate.abdessamad"><img src="assets/crimson/ab-tryhackme.svg" align="absmiddle" width="24" alt=""></a>&nbsp; <a href="https://tryhackme.com/p/bourkibate.abdessamad"><strong>TryHackMe</strong></a> &nbsp;·&nbsp; Top 1% overall &nbsp;·&nbsp; Diamond League &nbsp;·&nbsp; 42-day streak</p>
+<p><a href="https://tryhackme.com/p/bourkibate.abdessamad"><img src="assets/crimson/ab-tryhackme.svg" align="absmiddle" width="24" alt=""></a>&nbsp; <a href="https://tryhackme.com/p/bourkibate.abdessamad" title="TryHackMe"><img src="assets/crimson/ab-links.svg#train" width="150" alt="TryHackMe"></a> &nbsp;·&nbsp; Top 1% overall &nbsp;·&nbsp; Diamond League &nbsp;·&nbsp; 42-day streak</p>
 
 I won my weekly TryHackMe group **five weeks in a row**, from Bronze through Sapphire. I then placed third in Ruby and advanced to Diamond.
 
@@ -68,24 +66,24 @@ My TryHackMe capability score reached **88** by 27 December 2026.
 
 </details>
 
-<p><a href="https://leetcode.com/u/bourkibate-abdessamad/"><img src="assets/crimson/ab-leetcode.svg" align="absmiddle" width="24" alt=""></a>&nbsp; <a href="https://leetcode.com/u/bourkibate-abdessamad/"><strong>LeetCode</strong></a> &nbsp;·&nbsp; <strong>393 problems solved</strong> &nbsp;·&nbsp; 6 badges<br>
+<p><a href="https://leetcode.com/u/bourkibate-abdessamad/"><img src="assets/crimson/ab-leetcode.svg" align="absmiddle" width="24" alt=""></a>&nbsp; <a href="https://leetcode.com/u/bourkibate-abdessamad/" title="LeetCode"><img src="assets/crimson/ab-links.svg#leetcode" width="150" alt="LeetCode"></a> &nbsp;·&nbsp; <strong>393 problems solved</strong> &nbsp;·&nbsp; 6 badges<br>
 140 easy, 198 medium and 55 hard problems as of 27 December 2026.</p>
 
-<p><a href="https://app.hackthebox.com/users/4295029"><img src="assets/crimson/ab-hackthebox.svg" align="absmiddle" width="24" alt=""></a>&nbsp; <a href="https://app.hackthebox.com/users/4295029"><strong>Hack The Box</strong></a> &nbsp;·&nbsp; <strong>Level 40</strong> on 8 December 2026<br>
+<p><a href="https://app.hackthebox.com/users/4295029"><img src="assets/crimson/ab-hackthebox.svg" align="absmiddle" width="24" alt=""></a>&nbsp; <a href="https://app.hackthebox.com/users/4295029" title="Hack The Box"><img src="assets/crimson/ab-links.svg#htb" width="150" alt="Hack The Box"></a> &nbsp;·&nbsp; <strong>Level 40</strong> on 8 December 2026<br>
 I earned the System Sentinel, Trust Forger and Crypto Breaker badges through training in Windows fundamentals, public key infrastructure and ransomware threat hunting.</p>
 
 <a id="path"></a>
 <h3>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-path-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-path-light.svg">
-  <img src="assets/crimson/ab-path-light.svg" width="1200" alt="02 · Professional & academic path">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-sections.svg#path-dark">
+  <source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-sections.svg#path-light">
+  <img src="assets/crimson/ab-sections.svg#path-light" width="1200" alt="Professional & academic path">
 </picture>
 </h3>
 
 **Professional work**
 
-**Share'In Holding — Software & Cybersecurity Engineer | AI & EdTech**<br>
+**Share'In Holding — Software & Cybersecurity Engineer · AI & EdTech**<br>
 Casablanca, Morocco
 
 Since April 2026, I’ve worked in a hybrid role designing Moodle platforms, integrating AI into teaching workflows and assessing software vulnerabilities. I think about privacy early, when deciding what a platform should collect and who needs access.
@@ -102,14 +100,14 @@ Since April 2026, I’ve worked in a hybrid role designing Moodle platforms, int
 </thead>
 <tbody>
 <tr>
-<td valign="top"><b>University of the People</b><br><sub>United States</sub></td>
+<td valign="top"><b>University of the People</b></td>
 <td valign="top">Computer Science</td>
-<td valign="top">Undergraduate studies<br><img src="assets/crimson/ab-action-progress.svg" width="112" alt="In progress"></td>
+<td valign="top">Undergraduate studies<br><img src="assets/crimson/ab-tags.svg#action-progress" width="126" alt="In progress"></td>
 </tr>
 <tr>
-<td valign="top"><b>Al Madinah International University</b><br><sub>Malaysia</sub></td>
+<td valign="top"><b>Al Madinah International University</b></td>
 <td valign="top">Quranic Studies</td>
-<td valign="top">Undergraduate studies<br><img src="assets/crimson/ab-action-progress.svg" width="112" alt="In progress"></td>
+<td valign="top">Undergraduate studies<br><img src="assets/crimson/ab-tags.svg#action-progress" width="126" alt="In progress"></td>
 </tr>
 </tbody>
 </table>
@@ -126,19 +124,19 @@ Since April 2026, I’ve worked in a hybrid role designing Moodle platforms, int
 <tbody>
 <tr>
 <td valign="top"><b>Persistent identifier</b></td>
-<td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-record-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-record-light.svg"><img src="assets/editorial/icon-record-light.svg" width="16" height="16" alt=""></picture> <a href="https://orcid.org/0009-0000-6186-8071">ORCID 0009-0000-6186-8071</a></td>
+<td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-record-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-record-light.svg"><img src="assets/editorial/icon-record-light.svg" width="16" height="16" alt=""></picture> <a href="https://orcid.org/0009-0000-6186-8071" title="ORCID"><img src="assets/crimson/ab-links.svg#orcid" width="156" alt="ORCID"></a> &nbsp; 0009-0000-6186-8071</td>
 </tr>
 <tr>
 <td valign="top"><b>Research profiles</b></td>
-<td valign="top"><a href="https://scholar.google.com/citations?user=g9xg-vYAAAAJ">Google Scholar</a> &nbsp;·&nbsp; <a href="https://www.researchgate.net/profile/Abdessamad-Bourkibate-2">ResearchGate</a></td>
+<td valign="top"><a href="https://scholar.google.com/citations?user=g9xg-vYAAAAJ" title="Google Scholar"><img src="assets/crimson/ab-links.svg#scholar" width="156" alt="Google Scholar"></a> &nbsp; <a href="https://www.researchgate.net/profile/Abdessamad-Bourkibate-2" title="ResearchGate"><img src="assets/crimson/ab-links.svg#rg" width="156" alt="ResearchGate"></a></td>
 </tr>
 <tr>
 <td valign="top"><b>Professional background</b></td>
-<td valign="top"><a href="https://www.linkedin.com/in/abdessamad-bourkibate-b17717350/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://sciprofiles.com/profile/4765148">SciProfiles</a></td>
+<td valign="top"><a href="https://www.linkedin.com/in/abdessamad-bourkibate-b17717350/" title="LinkedIn"><img src="assets/crimson/ab-links.svg#linkedin" width="156" alt="LinkedIn"></a> &nbsp; <a href="https://sciprofiles.com/profile/4765148" title="SciProfiles"><img src="assets/crimson/ab-links.svg#sciprofiles" width="156" alt="SciProfiles"></a></td>
 </tr>
 <tr>
 <td valign="top"><b>Research CV</b></td>
-<td valign="top"><a href="docs/CV.md"><img src="assets/crimson/ab-action-cv.svg" width="65" alt="Open research CV"></a></td>
+<td valign="top"><a href="docs/CV.md"><img src="assets/crimson/ab-tags.svg#action-cv" width="111" alt="Open research CV"></a></td>
 </tr>
 </tbody>
 </table>
@@ -153,9 +151,9 @@ Computer Science provides a foundation for designing and evaluating digital syst
 <a id="research"></a>
 <h3>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-research-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-research-light.svg">
-  <img src="assets/crimson/ab-research-light.svg" width="1200" alt="03 · Research directions">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-sections.svg#research-dark">
+  <source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-sections.svg#research-light">
+  <img src="assets/crimson/ab-sections.svg#research-light" width="1200" alt="Research directions">
 </picture>
 </h3>
 
@@ -176,9 +174,9 @@ Across these projects, I ask how we can test a system’s reliability and explai
 <a id="projects"></a>
 <h3>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-projects-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-projects-light.svg">
-  <img src="assets/crimson/ab-projects-light.svg" width="1200" alt="04 · Engineering & research projects">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-sections.svg#projects-dark">
+  <source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-sections.svg#projects-light">
+  <img src="assets/crimson/ab-sections.svg#projects-light" width="1200" alt="Engineering & research projects">
 </picture>
 </h3>
 
@@ -186,25 +184,25 @@ Across these projects, I ask how we can test a system’s reliability and explai
 <thead>
 <tr>
 <th align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-projects-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-projects-light.svg"><img src="assets/editorial/icon-projects-light.svg" width="16" height="16" alt=""></picture>&nbsp; Project</th>
-<th align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-shield-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-shield-light.svg"><img src="assets/editorial/icon-shield-light.svg" width="16" height="16" alt=""></picture>&nbsp; Research / engineering focus</th>
+<th align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-shield-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-shield-light.svg"><img src="assets/editorial/icon-shield-light.svg" width="16" height="16" alt=""></picture>&nbsp; Engineering and research focus</th>
 <th align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-link-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-link-light.svg"><img src="assets/editorial/icon-link-light.svg" width="16" height="16" alt=""></picture>&nbsp; Resources</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-wireless-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-wireless-light.svg"><img src="assets/editorial/icon-wireless-light.svg" width="16" height="16" alt=""></picture> <a href="https://github.com/ABDESSAMAD-BOURKIBATE/mira-csi"><b>MIRA-CSI</b></a></td>
-<td valign="top"><b>Wi-Fi CSI activity recognition</b><br><sub>Missing observations and transfer evaluation</sub></td>
-<td valign="top"><a href="https://github.com/ABDESSAMAD-BOURKIBATE/mira-csi"><img src="assets/crimson/ab-action-code.svg" width="72" alt="Source code"></a>&nbsp;<a href="https://doi.org/10.20944/preprints202610.2930.v1"><img src="assets/crimson/ab-action-doi.svg" width="68" alt="Citable DOI record"></a></td>
+<td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-wireless-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-wireless-light.svg"><img src="assets/editorial/icon-wireless-light.svg" width="16" height="16" alt=""></picture> <b>MIRA-CSI</b></td>
+<td valign="top"><b>Wi-Fi CSI activity recognition</b></td>
+<td valign="top"><a href="https://github.com/ABDESSAMAD-BOURKIBATE/mira-csi"><img src="assets/crimson/ab-tags.svg#action-code" width="111" alt="Source code"></a>&nbsp;<a href="https://doi.org/10.20944/preprints202610.2930.v1"><img src="assets/crimson/ab-tags.svg#action-doi" width="111" alt="Citable DOI record"></a></td>
 </tr>
 <tr>
-<td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-shield-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-shield-light.svg"><img src="assets/editorial/icon-shield-light.svg" width="16" height="16" alt=""></picture> <a href="https://github.com/ABDESSAMAD-BOURKIBATE/AFRICA-ZT-EDU-Reproducible-Research"><b>AFRICA-ZT-EDU</b></a></td>
-<td valign="top"><b>Zero-trust and privacy-oriented architecture</b><br><sub>Cross-border digital education</sub></td>
-<td valign="top"><a href="https://github.com/ABDESSAMAD-BOURKIBATE/AFRICA-ZT-EDU-Reproducible-Research"><img src="assets/crimson/ab-action-code.svg" width="72" alt="Source code"></a>&nbsp;<a href="https://doi.org/10.5281/zenodo.22003109"><img src="assets/crimson/ab-action-doi.svg" width="68" alt="Citable DOI record"></a></td>
+<td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-shield-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-shield-light.svg"><img src="assets/editorial/icon-shield-light.svg" width="16" height="16" alt=""></picture> <b>AFRICA-ZT-EDU</b></td>
+<td valign="top"><b>Zero-trust and privacy-oriented architecture</b></td>
+<td valign="top"><a href="https://github.com/ABDESSAMAD-BOURKIBATE/AFRICA-ZT-EDU-Reproducible-Research"><img src="assets/crimson/ab-tags.svg#action-code" width="111" alt="Source code"></a>&nbsp;<a href="https://doi.org/10.5281/zenodo.22003109"><img src="assets/crimson/ab-tags.svg#action-doi" width="111" alt="Citable DOI record"></a></td>
 </tr>
 <tr>
-<td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-users-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-users-light.svg"><img src="assets/editorial/icon-users-light.svg" width="16" height="16" alt=""></picture> <a href="https://github.com/ABDESSAMAD-BOURKIBATE/FamilySec-Pro"><b>FamilySec-Pro</b></a></td>
-<td valign="top"><b>Family communication safety</b><br><sub>Suspicious-link and message detection</sub></td>
-<td valign="top"><a href="https://github.com/ABDESSAMAD-BOURKIBATE/FamilySec-Pro"><img src="assets/crimson/ab-action-code.svg" width="72" alt="Source code"></a></td>
+<td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-users-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-users-light.svg"><img src="assets/editorial/icon-users-light.svg" width="16" height="16" alt=""></picture> <b>FamilySec-Pro</b></td>
+<td valign="top"><b>Family communication safety</b></td>
+<td valign="top"><a href="https://github.com/ABDESSAMAD-BOURKIBATE/FamilySec-Pro"><img src="assets/crimson/ab-tags.svg#action-code" width="111" alt="Source code"></a></td>
 </tr>
 </tbody>
 </table>
@@ -215,36 +213,36 @@ Across these projects, I ask how we can test a system’s reliability and explai
 
 The preprint reports what happened when measurements were lost in groups and when the environment and participant cohort changed. The model card documents the conditions I tested and the limits of those results.
 
-[Source code](https://github.com/ABDESSAMAD-BOURKIBATE/mira-csi) · [Model card](https://github.com/ABDESSAMAD-BOURKIBATE/mira-csi/blob/main/MODEL_CARD.md) · [Published preprint](https://doi.org/10.20944/preprints202610.2930.v1)
+<a href="https://github.com/ABDESSAMAD-BOURKIBATE/mira-csi" title="Source code"><img src="assets/crimson/ab-links.svg#source" width="155" alt="Source code"></a> &nbsp; <a href="https://github.com/ABDESSAMAD-BOURKIBATE/mira-csi/blob/main/MODEL_CARD.md" title="Model card"><img src="assets/crimson/ab-links.svg#model" width="155" alt="Model card"></a> &nbsp; <a href="https://doi.org/10.20944/preprints202610.2930.v1" title="Published preprint"><img src="assets/crimson/ab-links.svg#preprint" width="155" alt="Published preprint"></a>
 
 <h4><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-shield-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-shield-light.svg"><img src="assets/editorial/icon-shield-light.svg" width="20" height="20" alt=""></picture>&nbsp; AFRICA-ZT-EDU</h4>
 
 **Protecting student data across borders.** I designed a policy-based zero-trust architecture for digital education in Africa. The repository contains the research materials, and the Zenodo record identifies the exact software version for citation.
 
-[Repository](https://github.com/ABDESSAMAD-BOURKIBATE/AFRICA-ZT-EDU-Reproducible-Research) · [Citable software record](https://doi.org/10.5281/zenodo.22003109)
+<a href="https://github.com/ABDESSAMAD-BOURKIBATE/AFRICA-ZT-EDU-Reproducible-Research" title="Repository"><img src="assets/crimson/ab-links.svg#repository" width="155" alt="Repository"></a> &nbsp; <a href="https://doi.org/10.5281/zenodo.22003109" title="Citable software record"><img src="assets/crimson/ab-links.svg#sw" width="155" alt="Citable software record"></a>
 
 <h4><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-users-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-users-light.svg"><img src="assets/editorial/icon-users-light.svg" width="20" height="20" alt=""></picture>&nbsp; FamilySec-Pro</h4>
 
 **Spotting suspicious messages at home.** FamilySec-Pro explores how software can flag phishing attempts, unsafe links and other risks in the messages families exchange.
 
-[Repository](https://github.com/ABDESSAMAD-BOURKIBATE/FamilySec-Pro)
+<a href="https://github.com/ABDESSAMAD-BOURKIBATE/FamilySec-Pro" title="Repository"><img src="assets/crimson/ab-links.svg#repository" width="155" alt="Repository"></a>
 
 <details>
 <summary><b>Additional software projects</b></summary>
 
-- [POLARIS](https://github.com/ABDESSAMAD-BOURKIBATE/polaris) — a cyber-intelligence interface and simulation project.
-- [CyberGuardPlatform](https://github.com/ABDESSAMAD-BOURKIBATE/CyberGuardPlatform) — a cybersecurity software repository.
-- [RoohVerse](https://github.com/ABDESSAMAD-BOURKIBATE/RoohVerse) — a digital application connecting practical features with Islamic culture.
-- [Browse all public repositories](https://github.com/ABDESSAMAD-BOURKIBATE?tab=repositories).
+- <a href="https://github.com/ABDESSAMAD-BOURKIBATE/polaris" title="POLARIS"><img src="assets/crimson/ab-links.svg#polaris" width="155" alt="POLARIS"></a> — a cyber-intelligence interface and simulation project.
+- <a href="https://github.com/ABDESSAMAD-BOURKIBATE/CyberGuardPlatform" title="CyberGuardPlatform"><img src="assets/crimson/ab-links.svg#cyber" width="155" alt="CyberGuardPlatform"></a> — CyberGuardPlatform, a cybersecurity software repository.
+- <a href="https://github.com/ABDESSAMAD-BOURKIBATE/RoohVerse" title="RoohVerse"><img src="assets/crimson/ab-links.svg#rooh" width="155" alt="RoohVerse"></a> — a digital application connecting practical features with Islamic culture.
+<a href="https://github.com/ABDESSAMAD-BOURKIBATE?tab=repositories" title="Browse all public repositories"><img src="assets/crimson/ab-links.svg#repos" width="155" alt="Browse all public repositories"></a>
 
 </details>
 
 <a id="technology"></a>
 <h3>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-technology-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-technology-light.svg">
-  <img src="assets/crimson/ab-technology-light.svg" width="1200" alt="05 · Languages & tools">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-sections.svg#technology-dark">
+  <source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-sections.svg#technology-light">
+  <img src="assets/crimson/ab-sections.svg#technology-light" width="1200" alt="Languages & tools">
 </picture>
 </h3>
 
@@ -354,11 +352,11 @@ I use these languages and tools across research software and application develop
 </tr>
 <tr>
 <td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-code-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-code-light.svg"><img src="assets/editorial/icon-code-light.svg" width="16" height="16" alt=""></picture> <b>Applications</b></td>
-<td valign="top">JavaScript / TypeScript · React · Django · Flask</td>
+<td valign="top">JavaScript · TypeScript · React · Django · Flask</td>
 </tr>
 <tr>
 <td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-record-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-record-light.svg"><img src="assets/editorial/icon-record-light.svg" width="16" height="16" alt=""></picture> <b>Reproducibility</b></td>
-<td valign="top">Git · Jupyter notebooks<br><sub>Documented inputs and evaluation procedures</sub></td>
+<td valign="top">Git · Jupyter notebooks</td>
 </tr>
 <tr>
 <td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-paper-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-paper-light.svg"><img src="assets/editorial/icon-paper-light.svg" width="16" height="16" alt=""></picture> <b>Scientific communication</b></td>
@@ -370,13 +368,13 @@ I use these languages and tools across research software and application develop
 <a id="publications"></a>
 <h3>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-publications-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-publications-light.svg">
-  <img src="assets/crimson/ab-publications-light.svg" width="1200" alt="06 · Publications & research outputs">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-sections.svg#publications-dark">
+  <source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-sections.svg#publications-light">
+  <img src="assets/crimson/ab-sections.svg#publications-light" width="1200" alt="Publications & research outputs">
 </picture>
 </h3>
 
-Research by **Abdessamad Bourkibate**. Open a title to read the original work or follow the citation links below the table.
+Research by **Abdessamad Bourkibate**. Select a red badge to open the original publication or software record.
 
 <table width="100%">
 <thead>
@@ -389,81 +387,81 @@ Research by **Abdessamad Bourkibate**. Open a title to read the original work or
 <tbody>
 <tr>
 <td valign="top"><b>2026</b></td>
-<td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-wireless-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-wireless-light.svg"><img src="assets/editorial/icon-wireless-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b><a href="https://doi.org/10.20944/preprints202610.2930.v1">Reliability Assessment of Wi-Fi CSI-Based Activity Recognition Under Environmental Shift and Structured Measurement Loss</a></b><br><sub>How gaps in Wi-Fi measurements and changes of setting affect a classifier.</sub></td>
-<td valign="top"><img src="assets/crimson/ab-format-preprint.svg" width="96" alt="Preprint"><br><sub>Preprints.org</sub></td>
+<td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-wireless-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-wireless-light.svg"><img src="assets/editorial/icon-wireless-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b>Reliability Assessment of Wi-Fi CSI-Based Activity Recognition Under Environmental Shift and Structured Measurement Loss</b></td>
+<td align="center" valign="top"><a href="https://doi.org/10.20944/preprints202610.2930.v1" title="Open on Preprints.org"><img src="assets/crimson/ab-tags.svg#format-preprint" width="134" alt="Preprint · Preprints.org"></a></td>
 </tr>
 <tr>
 <td valign="top"><b>2026</b></td>
-<td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-shield-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-shield-light.svg"><img src="assets/editorial/icon-shield-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b><a href="https://doi.org/10.5281/zenodo.22003109">AFRICA-ZT-EDU: A Policy-Centric Zero-Trust and Privacy-Preserving Architecture for Cross-Border Digital Education in Africa</a></b><br><sub>Access policies for student data shared across national borders.</sub></td>
-<td valign="top"><img src="assets/crimson/ab-format-software.svg" width="96" alt="Research software"><br><sub>Zenodo</sub></td>
+<td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-shield-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-shield-light.svg"><img src="assets/editorial/icon-shield-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b>AFRICA-ZT-EDU: A Policy-Centric Zero-Trust and Privacy-Preserving Architecture for Cross-Border Digital Education in Africa</b></td>
+<td align="center" valign="top"><a href="https://doi.org/10.5281/zenodo.22003109" title="Open on Zenodo"><img src="assets/crimson/ab-tags.svg#format-software" width="134" alt="Research software · Zenodo"></a></td>
 </tr>
 <tr>
 <td valign="top"><b>2026</b></td>
-<td valign="top" dir="rtl" align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-journal-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-journal-light.svg"><img src="assets/editorial/icon-journal-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b><a href="https://www.ruaafikriya.net/fr/articles/c3d7ff05-9284-4491-9f29-6b64d57e90a3">فقه الأمن السيبراني الأسري وتحديات السيادة الرقمية: مقاربة تأصيلية في ضوء القواعد الفقهية والتشريعات القانونية</a></b><br><sub>الخصوصية الأسرية والسيادة الرقمية في الفقه والقانون.</sub></td>
-<td valign="top"><img src="assets/crimson/ab-format-article.svg" width="89" alt="Journal article"><br><sub>مجلة رؤى فكرية · issue 2</sub></td>
+<td valign="top" dir="rtl" align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-journal-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-journal-light.svg"><img src="assets/editorial/icon-journal-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b>فقه الأمن السيبراني الأسري وتحديات السيادة الرقمية: مقاربة تأصيلية في ضوء القواعد الفقهية والتشريعات القانونية</b></td>
+<td align="center" valign="top"><a href="https://www.ruaafikriya.net/fr/articles/c3d7ff05-9284-4491-9f29-6b64d57e90a3" title="Open on مجلة رؤى فكرية · issue 2"><img src="assets/crimson/ab-tags.svg#format-article" width="134" alt="Journal article · مجلة رؤى فكرية · issue 2"></a></td>
 </tr>
 <tr>
 <td valign="top"><b>2026</b></td>
-<td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-record-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-record-light.svg"><img src="assets/editorial/icon-record-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b><a href="https://doi.org/10.31219/osf.io/vd8ye_v1">Risk to Obligation Mapping in Family Cybersecurity Jurisprudence: A Normative-Operational Supplement</a></b><br><sub>Connecting online risks to the responsibilities of family members.</sub></td>
-<td valign="top"><img src="assets/crimson/ab-format-preprint.svg" width="96" alt="Preprint"><br><sub>OSF</sub></td>
+<td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-record-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-record-light.svg"><img src="assets/editorial/icon-record-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b>Risk to Obligation Mapping in Family Cybersecurity Jurisprudence: A Normative-Operational Supplement</b></td>
+<td align="center" valign="top"><a href="https://doi.org/10.31219/osf.io/vd8ye_v1" title="Open on OSF"><img src="assets/crimson/ab-tags.svg#format-preprint" width="134" alt="Preprint · OSF"></a></td>
 </tr>
 <tr>
 <td valign="top"><b>2026</b></td>
-<td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-academic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-academic-light.svg"><img src="assets/editorial/icon-academic-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b><a href="https://doi.org/10.2139/ssrn.6099606">Family Cybersecurity Jurisprudence (FCJ): A Foundational Interdisciplinary Framework Integrating Islamic Legal Theory, Cybersecurity Engineering, and Digital Family Psychology</a></b><br><sub>Where Islamic legal theory, security engineering and family psychology meet.</sub></td>
-<td valign="top"><img src="assets/crimson/ab-format-preprint.svg" width="96" alt="Preprint"><br><sub>SSRN; <a href="https://doi.org/10.31219/osf.io/yhmgx_v1">OSF version</a></sub></td>
+<td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-academic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-academic-light.svg"><img src="assets/editorial/icon-academic-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b>Family Cybersecurity Jurisprudence (FCJ): A Foundational Interdisciplinary Framework Integrating Islamic Legal Theory, Cybersecurity Engineering, and Digital Family Psychology</b></td>
+<td align="center" valign="top"><a href="https://doi.org/10.2139/ssrn.6099606" title="Open on SSRN"><img src="assets/crimson/ab-tags.svg#format-preprint" width="134" alt="Preprint · SSRN"></a></td>
 </tr>
 <tr>
 <td valign="top"><b>2026</b></td>
-<td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-cpu-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-cpu-light.svg"><img src="assets/editorial/icon-cpu-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b><a href="https://doi.org/10.21203/rs.3.rs-8812364/v1">Entropy-Driven Gradient Stability in Large Language Models: A Non-Equilibrium Thermodynamic Framework for Reinforcement Learning Optimization</a></b><br><sub>Using thermodynamics to study stability during language model training.</sub></td>
-<td valign="top"><img src="assets/crimson/ab-format-preprint.svg" width="96" alt="Preprint"><br><sub>Research Square</sub></td>
+<td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-cpu-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-cpu-light.svg"><img src="assets/editorial/icon-cpu-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b>Entropy-Driven Gradient Stability in Large Language Models: A Non-Equilibrium Thermodynamic Framework for Reinforcement Learning Optimization</b></td>
+<td align="center" valign="top"><a href="https://doi.org/10.21203/rs.3.rs-8812364/v1" title="Open on Research Square"><img src="assets/crimson/ab-tags.svg#format-preprint" width="134" alt="Preprint · Research Square"></a></td>
 </tr>
 <tr>
 <td valign="top"><b>2026</b></td>
-<td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-link-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-link-light.svg"><img src="assets/editorial/icon-link-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b><a href="https://doi.org/10.36227/techrxiv.176948811.18136133/v1">Quantifying Vulnerability in Sociotechnical Family Systems: A Centrality-Based Mitigation Framework</a></b><br><sub>Which connections in a household network matter most for risk reduction?</sub></td>
-<td valign="top"><img src="assets/crimson/ab-format-preprint.svg" width="96" alt="Preprint"><br><sub>TechRxiv</sub></td>
+<td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-link-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-link-light.svg"><img src="assets/editorial/icon-link-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b>Quantifying Vulnerability in Sociotechnical Family Systems: A Centrality-Based Mitigation Framework</b></td>
+<td align="center" valign="top"><a href="https://doi.org/10.36227/techrxiv.176948811.18136133/v1" title="Open on TechRxiv"><img src="assets/crimson/ab-tags.svg#format-preprint" width="134" alt="Preprint · TechRxiv"></a></td>
 </tr>
 <tr>
 <td valign="top"><b>2026</b></td>
-<td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-projects-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-projects-light.svg"><img src="assets/editorial/icon-projects-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b><a href="https://doi.org/10.2139/ssrn.5935436">The Sovereign Home Protocol: Re-Engineering Digital Immunity Through Embedded Network Isolation and the Axiological Dimension of Privacy</a></b><br><sub>Network isolation and the meaning of privacy in the connected home.</sub></td>
-<td valign="top"><img src="assets/crimson/ab-format-working.svg" width="131" alt="Working paper"><br><sub>SSRN; written December 2025</sub></td>
+<td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-projects-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-projects-light.svg"><img src="assets/editorial/icon-projects-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b>The Sovereign Home Protocol: Re-Engineering Digital Immunity Through Embedded Network Isolation and the Axiological Dimension of Privacy</b></td>
+<td align="center" valign="top"><a href="https://doi.org/10.2139/ssrn.5935436" title="Open on SSRN"><img src="assets/crimson/ab-tags.svg#format-working" width="134" alt="Working paper · SSRN"></a></td>
 </tr>
 <tr>
 <td valign="top"><b>2025</b></td>
-<td valign="top" dir="rtl" align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-users-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-users-light.svg"><img src="assets/editorial/icon-users-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b><a href="https://doi.org/10.5281/zenodo.17167669">الطفولة الرقمية في المغرب: الذكاء الاصطناعي والذكاء العاطفي من منظور فقه الأمن السيبراني الأسري</a></b><br><sub>كيف يتفاعل الأطفال في المغرب مع الذكاء الاصطناعي على المستوى العاطفي؟</sub></td>
-<td valign="top"><img src="assets/crimson/ab-format-proposal.svg" width="96" alt="Research proposal"><br><sub>Zenodo</sub></td>
+<td valign="top" dir="rtl" align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-users-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-users-light.svg"><img src="assets/editorial/icon-users-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b>الطفولة الرقمية في المغرب: الذكاء الاصطناعي والذكاء العاطفي من منظور فقه الأمن السيبراني الأسري</b></td>
+<td align="center" valign="top"><a href="https://doi.org/10.5281/zenodo.17167669" title="Open on Zenodo"><img src="assets/crimson/ab-tags.svg#format-proposal" width="134" alt="Research proposal · Zenodo"></a></td>
 </tr>
 <tr>
 <td valign="top"><b>2025</b></td>
-<td valign="top" dir="rtl" align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-book-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-book-light.svg"><img src="assets/editorial/icon-book-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b><a href="https://doi.org/10.5281/zenodo.17108085">دليل فقه الأمن السيبراني الأسري</a></b><br><sub>إرشادات عملية للأسر تجمع بين الحماية التقنية والتربية والضوابط الشرعية.</sub></td>
-<td valign="top"><img src="assets/crimson/ab-format-guide.svg" width="88" alt="Guide"><br><sub>Zenodo; <a href="https://doi.org/10.13140/RG.2.2.25358.42566">ResearchGate version</a></sub></td>
+<td valign="top" dir="rtl" align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-book-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-book-light.svg"><img src="assets/editorial/icon-book-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b>دليل فقه الأمن السيبراني الأسري</b></td>
+<td align="center" valign="top"><a href="https://doi.org/10.5281/zenodo.17108085" title="Open on Zenodo"><img src="assets/crimson/ab-tags.svg#format-guide" width="134" alt="Guide · Zenodo"></a></td>
 </tr>
 <tr>
 <td valign="top"><b>2025</b></td>
-<td valign="top" dir="rtl" align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-idea-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-idea-light.svg"><img src="assets/editorial/icon-idea-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b><a href="https://doi.org/10.13140/RG.2.2.20973.50406">ترند Ghibli Style في عصر الذكاء الاصطناعي: قراءة تحليلية بين الإبداع والتأثير الاجتماعي في سياق مشروع Veo Google</a></b><br><sub>قراءة في الإبداع والأثر الاجتماعي للصور المنتجة بالذكاء الاصطناعي.</sub></td>
-<td valign="top"><img src="assets/crimson/ab-format-manuscript.svg" width="110" alt="Research manuscript"><br><sub>ResearchGate</sub></td>
+<td valign="top" dir="rtl" align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-idea-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-idea-light.svg"><img src="assets/editorial/icon-idea-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b>ترند Ghibli Style في عصر الذكاء الاصطناعي: قراءة تحليلية بين الإبداع والتأثير الاجتماعي في سياق مشروع Veo Google</b></td>
+<td align="center" valign="top"><a href="https://doi.org/10.13140/RG.2.2.20973.50406" title="Open on ResearchGate"><img src="assets/crimson/ab-tags.svg#format-manuscript" width="134" alt="Research manuscript · ResearchGate"></a></td>
 </tr>
 </tbody>
 </table>
 
 **Citation resources**
 
-[Download the BibTeX references](references.bib) · [Full research CV](docs/CV.md) · [ORCID works](https://orcid.org/0009-0000-6186-8071)
+<a href="references.bib" title="Download the BibTeX references"><img src="assets/crimson/ab-links.svg#bib" width="155" alt="Download the BibTeX references"></a> &nbsp; <a href="docs/CV.md" title="Full research CV"><img src="assets/crimson/ab-links.svg#researchcv" width="155" alt="Full research CV"></a> &nbsp; <a href="https://orcid.org/0009-0000-6186-8071" title="ORCID works"><img src="assets/crimson/ab-links.svg#orcid" width="155" alt="ORCID works"></a>
 
 <details>
 <summary><b>Versions and linked records</b></summary>
 
-- The FCJ foundational preprint has linked [SSRN](https://doi.org/10.2139/ssrn.6099606) and [OSF](https://doi.org/10.31219/osf.io/yhmgx_v1) records.
-- The family cybersecurity guide is available through [Zenodo](https://doi.org/10.5281/zenodo.17108085) and [ResearchGate](https://doi.org/10.13140/RG.2.2.25358.42566).
-- AFRICA-ZT-EDU has a [version-specific software record](https://doi.org/10.5281/zenodo.22003109).
+- **Family Cybersecurity Jurisprudence**<br><a href="https://doi.org/10.2139/ssrn.6099606" title="SSRN"><img src="assets/crimson/ab-links.svg#ssrn" width="155" alt="SSRN"></a> &nbsp; <a href="https://doi.org/10.31219/osf.io/yhmgx_v1" title="OSF"><img src="assets/crimson/ab-links.svg#osf" width="155" alt="OSF"></a>
+- **Family cybersecurity guide**<br><a href="https://doi.org/10.5281/zenodo.17108085" title="Zenodo"><img src="assets/crimson/ab-links.svg#zenodo" width="155" alt="Zenodo"></a> &nbsp; <a href="https://doi.org/10.13140/RG.2.2.25358.42566" title="ResearchGate"><img src="assets/crimson/ab-links.svg#rg" width="155" alt="ResearchGate"></a>
+- **AFRICA-ZT-EDU**<br><a href="https://doi.org/10.5281/zenodo.22003109" title="version-specific software record"><img src="assets/crimson/ab-links.svg#sw" width="155" alt="version-specific software record"></a>
 
 </details>
 
 <a id="network"></a>
 <h3>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-network-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-network-light.svg">
-  <img src="assets/crimson/ab-network-light.svg" width="1200" alt="07 · Research presence">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-sections.svg#network-dark">
+  <source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-sections.svg#network-light">
+  <img src="assets/crimson/ab-sections.svg#network-light" width="1200" alt="Research presence">
 </picture>
 </h3>
 
@@ -498,19 +496,19 @@ Find my publications, software releases and author profiles on the platforms bel
 
 <table width="100%">
 <tr>
-<td width="33%" align="center" valign="top"><a href="https://www.asmhafrica.com/ar/faculty"><img src="https://www.google.com/s2/favicons?domain=asmhafrica.com&amp;sz=64" height="30" alt="ASMH Africa logo"><br><b>ASMH Africa</b></a><br><sub>Director of Pedagogical Innovation and Digital Transformation</sub></td>
-<td width="33%" align="center" valign="top"><a href="https://welc.wipo.int/lms/verify/index.php?q=3t0CiWyovo"><img src="https://www.google.com/s2/favicons?domain=wipo.int&amp;sz=64" height="30" alt="WIPO Academy logo"><br><b>WIPO Academy</b></a><br><sub>DL-101 · General Course on Intellectual Property</sub></td>
-<td width="33%" align="center" valign="top"><a href="https://www.scilit.com/scholars/019f2a3f975d738a884ecbc12e9d93dd"><img src="assets/crimson/ab-scilit.svg" height="30" alt="Scilit logo"><br><b>Scilit</b></a><br><sub>Author index · Wi-Fi sensing and AI</sub></td>
+<td width="33%" align="center" valign="middle"><a href="https://www.asmhafrica.com/ar/faculty" title="Director of Pedagogical Innovation and Digital Transformation"><img src="https://www.google.com/s2/favicons?domain=asmhafrica.com&amp;sz=64" height="30" alt="ASMH Africa logo"><br><img src="assets/crimson/ab-links.svg#agency" width="161" alt="ASMH Africa"></a></td>
+<td width="33%" align="center" valign="middle"><a href="https://welc.wipo.int/lms/verify/index.php?q=3t0CiWyovo" title="DL-101 · General Course on Intellectual Property"><img src="https://www.google.com/s2/favicons?domain=wipo.int&amp;sz=64" height="30" alt="WIPO Academy logo"><br><img src="assets/crimson/ab-links.svg#wipo" width="161" alt="WIPO Academy"></a></td>
+<td width="33%" align="center" valign="middle"><a href="https://www.scilit.com/scholars/019f2a3f975d738a884ecbc12e9d93dd" title="Author index · Wi-Fi sensing and AI"><img src="assets/crimson/ab-scilit.svg" height="30" alt="Scilit logo"><br><img src="assets/crimson/ab-links.svg#scilit" width="161" alt="Scilit"></a></td>
 </tr>
 <tr>
-<td width="33%" align="center" valign="top"><a href="https://www.ryefieldbooks.com/books/فقه-الأمن-السيبراني-الأسري/9786630261844"><img src="https://www.google.com/s2/favicons?domain=noor-publishing.com&amp;sz=64" height="30" alt="Noor Publishing logo"><br><b>Noor Publishing</b></a><br><sub>فقه الأمن السيبراني الأسري<br>ISBN 978-66-30-26184-4</sub></td>
-<td width="33%" align="center" valign="top"><a href="https://music.amazon.in/podcasts/e896a927-f8e2-466f-822e-2bf04e78ab5d/فقه-الأمن-السيبراني-الأسري"><img src="https://www.google.com/s2/favicons?domain=music.amazon.com&amp;sz=64" height="30" alt="Amazon Music logo"><br><b>Amazon Music</b></a><br><sub>فقه الأمن السيبراني الأسري<br>Arabic podcast</sub></td>
-<td width="33%" align="center" valign="top"><a href="https://lanfrica.com/en/record/github-abdessamad-bourkibate-africa-zt-edu-reproducible-research"><img src="https://www.google.com/s2/favicons?domain=lanfrica.com&amp;sz=64" height="30" alt="Lanfrica logo"><br><b>Lanfrica</b></a><br><sub>AFRICA-ZT-EDU · Research software</sub></td>
+<td width="33%" align="center" valign="middle"><a href="https://www.ryefieldbooks.com/books/فقه-الأمن-السيبراني-الأسري/9786630261844" title="فقه الأمن السيبراني الأسري · ISBN 978-66-30-26184-4"><img src="https://www.google.com/s2/favicons?domain=noor-publishing.com&amp;sz=64" height="30" alt="Noor Publishing logo"><br><img src="assets/crimson/ab-links.svg#noor" width="161" alt="Noor Publishing"></a></td>
+<td width="33%" align="center" valign="middle"><a href="https://music.amazon.in/podcasts/e896a927-f8e2-466f-822e-2bf04e78ab5d/فقه-الأمن-السيبراني-الأسري" title="فقه الأمن السيبراني الأسري · Arabic podcast"><img src="https://www.google.com/s2/favicons?domain=music.amazon.com&amp;sz=64" height="30" alt="Amazon Music logo"><br><img src="assets/crimson/ab-links.svg#amazon" width="161" alt="Amazon Music"></a></td>
+<td width="33%" align="center" valign="middle"><a href="https://lanfrica.com/en/record/github-abdessamad-bourkibate-africa-zt-edu-reproducible-research" title="AFRICA-ZT-EDU · Research software"><img src="https://www.google.com/s2/favicons?domain=lanfrica.com&amp;sz=64" height="30" alt="Lanfrica logo"><br><img src="assets/crimson/ab-links.svg#lan" width="161" alt="Lanfrica"></a></td>
 </tr>
 <tr>
-<td width="33%" align="center" valign="top"><a href="https://portal.arid.my/Community/31da2931-5533-4687-90ea-cebf3859beae.pdf"><img src="https://arid.sfo3.cdn.digitaloceanspaces.com/Arid/images/logo.png" width="105" alt="ARID logo"><br><b>ARID</b></a><br><sub>Digital childhood in Morocco · Arabic paper</sub></td>
-<td width="33%" align="center" valign="top"><a href="https://io.hsoub.com/tech/174663-فقه-الأمن-السيبراني-الأسري-رؤية-ثورية-لعصر-الرقمنة-بتأسيس-عبد-الصمد-بوركيبات"><img src="https://io.hsoubcdn.com/assets/favicon-c68fc3ea.png" height="30" alt="Hsoub I/O logo"><br><b>Hsoub I/O</b></a><br><sub>Family cybersecurity · Arabic essay</sub></td>
-<td width="33%" align="center" valign="top"><a href="https://medium.com/@bourkibate.abdessamad/family-cybersecurity-jurisprudence-a-revolutionary-vision-for-the-digital-age-2e55f98d9607"><img src="https://miro.medium.com/v2/resize:fill:304:304/10fd5c419ac61637245384e7099e131627900034828f4f386bdaa47a74eae156" height="30" alt="Medium logo"><br><b>Medium</b></a><br><sub>Family cybersecurity · English essay</sub></td>
+<td width="33%" align="center" valign="middle"><a href="https://portal.arid.my/Community/31da2931-5533-4687-90ea-cebf3859beae.pdf" title="Digital childhood in Morocco · Arabic paper"><img src="https://arid.sfo3.cdn.digitaloceanspaces.com/Arid/images/logo.png" width="105" alt="ARID logo"><br><img src="assets/crimson/ab-links.svg#arid" width="161" alt="ARID"></a></td>
+<td width="33%" align="center" valign="middle"><a href="https://io.hsoub.com/tech/174663-فقه-الأمن-السيبراني-الأسري-رؤية-ثورية-لعصر-الرقمنة-بتأسيس-عبد-الصمد-بوركيبات" title="Family cybersecurity · Arabic essay"><img src="https://io.hsoubcdn.com/assets/favicon-c68fc3ea.png" height="30" alt="Hsoub I/O logo"><br><img src="assets/crimson/ab-links.svg#hsoub" width="161" alt="Hsoub I/O"></a></td>
+<td width="33%" align="center" valign="middle"><a href="https://medium.com/@bourkibate.abdessamad/family-cybersecurity-jurisprudence-a-revolutionary-vision-for-the-digital-age-2e55f98d9607" title="Family cybersecurity · English essay"><img src="https://miro.medium.com/v2/resize:fill:304:304/10fd5c419ac61637245384e7099e131627900034828f4f386bdaa47a74eae156" height="30" alt="Medium logo"><br><img src="assets/crimson/ab-links.svg#medium" width="161" alt="Medium"></a></td>
 </tr>
 </table>
 
@@ -523,9 +521,9 @@ Find my publications, software releases and author profiles on the platforms bel
 <a id="collaboration"></a>
 <h3>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-collaboration-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-collaboration-light.svg">
-  <img src="assets/crimson/ab-collaboration-light.svg" width="1200" alt="08 · Collaboration & contact">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-sections.svg#collaboration-dark">
+  <source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-sections.svg#collaboration-light">
+  <img src="assets/crimson/ab-sections.svg#collaboration-light" width="1200" alt="Collaboration & contact">
 </picture>
 </h3>
 
@@ -562,10 +560,13 @@ I welcome collaborations on reproducible experiments, secure learning platforms 
 </tbody>
 </table>
 
-For research or professional enquiries: **[a.bourkibate@share-in.ma](mailto:a.bourkibate@share-in.ma)**.
+<p><strong>Research and professional enquiries</strong><br>a.bourkibate&#64;share-in.ma</p>
+
+<p><a href="mailto:a.bourkibate@share-in.ma" title="Email Abdessamad"><img src="assets/crimson/ab-links.svg#email" width="154" alt="Email Abdessamad"></a></p>
 
 For software questions, use the relevant repository's issue tracker and include a clear description and reproduction steps.
 
-<p align="center"><b>Abdessamad Bourkibate</b><br><sub>Software & Cybersecurity Engineer · AI & EdTech · Casablanca, Morocco</sub><br><a href="https://orcid.org/0009-0000-6186-8071"><sub>ORCID 0009-0000-6186-8071</sub></a></p>
+<p align="center"><b>Abdessamad Bourkibate</b></p>
+
 
 
