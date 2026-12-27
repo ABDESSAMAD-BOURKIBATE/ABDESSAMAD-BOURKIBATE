@@ -23,13 +23,13 @@
 </picture>
 </h3>
 
-I am **Abdessamad Bourkibate**, a **Software & Cybersecurity Engineer** at **Share'In Holding**, based in **Casablanca, Morocco**. My work brings together software engineering, artificial intelligence and educational technology, with an interest in systems that are useful, secure and understandable to the people who depend on them.
+I’m **Abdessamad Bourkibate**, a **Software & Cybersecurity Engineer** at **Share'In Holding** in Casablanca, Morocco. I build learning platforms and study two questions about them. When can we trust a model’s predictions? How much personal data does a service really need?
 
-My academic path combines **Computer Science at the University of the People, United States**, and **Quranic Studies at Al Madinah International University, Malaysia**. Both are undergraduate studies in progress. This combination informs my interest in the technical, ethical and social dimensions of digital systems.
+I’m pursuing undergraduate studies in **Computer Science at the University of the People** in the United States and **Quranic Studies at Al Madinah International University** in Malaysia. One field helps me test what a system can do. The other shapes the questions I ask about privacy, responsibility and online harm.
 
-My research covers **reliable machine learning, Wi-Fi sensing, digital privacy, family cybersecurity and technology-supported learning**. I also explore the relationship between Islamic legal thought, digital ethics, online protection and the governance of artificial intelligence.
+My research spans **reliable machine learning, Wi-Fi sensing, digital privacy, family cybersecurity and education**. I also write about how Islamic legal thought and digital ethics can inform the governance of AI.
 
-I develop research software, document experiments and write across these connected areas. **MIRA-CSI** examines activity recognition from recorded Wi-Fi channel state information; **AFRICA-ZT-EDU** explores privacy-oriented education architectures; my interdisciplinary writing considers the protection of individuals and families in digitally connected environments.
+Three projects put these questions into practice. **[MIRA-CSI](https://github.com/ABDESSAMAD-BOURKIBATE/mira-csi)** tests how missing Wi-Fi measurements affect predictions. **[AFRICA-ZT-EDU](https://github.com/ABDESSAMAD-BOURKIBATE/AFRICA-ZT-EDU-Reproducible-Research)** examines how schools can share data across borders while protecting students. **[FamilySec-Pro](https://github.com/ABDESSAMAD-BOURKIBATE/FamilySec-Pro)** explores how to flag suspicious links in everyday messages.
 
 <a id="results"></a>
 <h3>
@@ -88,7 +88,7 @@ I earned the System Sentinel, Trust Forger and Crypto Breaker badges through tra
 **Share'In Holding — Software & Cybersecurity Engineer | AI & EdTech**<br>
 Casablanca, Morocco
 
-Since April 2026, I have worked in a hybrid role on Moodle platform architecture, AI-supported educational workflows, security by design and vulnerability assessment. I connect this engineering work with research questions about reliability, privacy and digital learning.
+Since April 2026, I’ve worked in a hybrid role designing Moodle platforms, integrating AI into teaching workflows and assessing software vulnerabilities. I think about privacy early, when deciding what a platform should collect and who needs access.
 
 **Academic studies**
 
@@ -159,19 +159,19 @@ Computer Science provides a foundation for designing and evaluating digital syst
 </picture>
 </h3>
 
-#### Reliable machine learning & wireless sensing
+<h4><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-wireless-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-wireless-light.svg"><img src="assets/editorial/icon-wireless-light.svg" width="20" height="20" alt=""></picture>&nbsp; Reliable machine learning &amp; wireless sensing</h4>
 
-I study how models behave when observations are incomplete or when acquisition conditions change. My technical interests include Wi-Fi CSI activity recognition, structured missing measurements, predictive reliability, probability quality and the design of reproducible evaluations.
+**Can a model tell when its predictions are unreliable?** I test how activity recognition changes when Wi-Fi channel state information (CSI) goes missing or when the room and participants change. I compare prediction accuracy with the confidence the model assigns to each result.
 
-#### Cybersecurity, privacy & education systems
+<h4><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-shield-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-shield-light.svg"><img src="assets/editorial/icon-shield-light.svg" width="20" height="20" alt=""></picture>&nbsp; Cybersecurity, privacy &amp; education systems</h4>
 
-I explore secure software, privacy engineering and zero-trust approaches, including their application to educational technology. I am interested in connecting architecture, policy and practical implementation across institutions and users.
+**What should a learning platform share across institutions?** I examine how access policies and zero-trust architecture can protect student data as it moves between education systems.
 
-#### Family cybersecurity & digital ethics
+<h4><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-users-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-users-light.svg"><img src="assets/editorial/icon-users-light.svg" width="20" height="20" alt=""></picture>&nbsp; Family cybersecurity &amp; digital ethics</h4>
 
-My interdisciplinary writing addresses families as connected social and technical systems. Topics include digital childhood, online protection, digital sovereignty, Islamic legal thought and the ethical implications of artificial intelligence.
+**How can a family protect a child online while respecting their privacy?** I draw on cybersecurity, Islamic legal thought and digital ethics to explore digital childhood, household privacy and the use of AI at home.
 
-These research directions are connected by a shared question: **how can digital systems become more dependable while serving the people and communities who use them?**
+Across these projects, I ask how we can test a system’s reliability and explain its limits to the people who rely on it.
 
 <a id="projects"></a>
 <h3>
@@ -209,23 +209,23 @@ These research directions are connected by a shared question: **how can digital 
 </tbody>
 </table>
 
-#### MIRA-CSI
+<h4><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-wireless-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-wireless-light.svg"><img src="assets/editorial/icon-wireless-light.svg" width="20" height="20" alt=""></picture>&nbsp; MIRA-CSI</h4>
 
-**Missingness-informed recognition of activities from Wi-Fi CSI.** An experimental research implementation for activity recognition and evaluation with incomplete recordings and changes in environment and participant cohort. The repository provides code, documented evaluation materials and a model card.
+**Recognising activity from incomplete Wi-Fi signals.** I built an offline classifier to study how gaps in recorded signals affect activity recognition. The repository includes the source code, evaluation procedure and a model card.
 
-The associated preprint evaluates public recordings and examines performance and predictive reliability under structured observation loss and environment–cohort change. This is an offline research classifier; the linked model card describes its intended use and evaluated conditions.
+The preprint reports what happened when measurements were lost in groups and when the environment and participant cohort changed. The model card documents the conditions I tested and the limits of those results.
 
 [Source code](https://github.com/ABDESSAMAD-BOURKIBATE/mira-csi) · [Model card](https://github.com/ABDESSAMAD-BOURKIBATE/mira-csi/blob/main/MODEL_CARD.md) · [Published preprint](https://doi.org/10.20944/preprints202610.2930.v1)
 
-#### AFRICA-ZT-EDU
+<h4><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-shield-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-shield-light.svg"><img src="assets/editorial/icon-shield-light.svg" width="20" height="20" alt=""></picture>&nbsp; AFRICA-ZT-EDU</h4>
 
-**A policy-centric zero-trust and privacy-preserving architecture for cross-border digital education in Africa.** Research materials connecting education systems, privacy and security architecture, with a Zenodo software record for citation.
+**Protecting student data across borders.** I designed a policy-based zero-trust architecture for digital education in Africa. The repository contains the research materials, and the Zenodo record identifies the exact software version for citation.
 
 [Repository](https://github.com/ABDESSAMAD-BOURKIBATE/AFRICA-ZT-EDU-Reproducible-Research) · [Citable software record](https://doi.org/10.5281/zenodo.22003109)
 
-#### FamilySec-Pro
+<h4><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-users-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-users-light.svg"><img src="assets/editorial/icon-users-light.svg" width="20" height="20" alt=""></picture>&nbsp; FamilySec-Pro</h4>
 
-**A family communication safety software project.** The project explores suspicious-link, phishing and unsafe-message detection, connecting software development with family-oriented digital protection.
+**Spotting suspicious messages at home.** FamilySec-Pro explores how software can flag phishing attempts, unsafe links and other risks in the messages families exchange.
 
 [Repository](https://github.com/ABDESSAMAD-BOURKIBATE/FamilySec-Pro)
 
@@ -376,9 +376,7 @@ I use these languages and tools across research software and application develop
 </picture>
 </h3>
 
-The catalogue below links to my research outputs and identifies their publication types. **Preprints, working papers, research software, guides and journal articles** are listed with their respective sources.
-
-Author: **Abdessamad Bourkibate**.
+Research by **Abdessamad Bourkibate**. Open a title to read the original work or follow the citation links below the table.
 
 <table width="100%">
 <thead>
@@ -391,57 +389,57 @@ Author: **Abdessamad Bourkibate**.
 <tbody>
 <tr>
 <td valign="top"><b>2026</b></td>
-<td valign="top"><b><a href="https://doi.org/10.20944/preprints202610.2930.v1">Reliability Assessment of Wi-Fi CSI-Based Activity Recognition Under Environmental Shift and Structured Measurement Loss</a></b></td>
+<td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-wireless-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-wireless-light.svg"><img src="assets/editorial/icon-wireless-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b><a href="https://doi.org/10.20944/preprints202610.2930.v1">Reliability Assessment of Wi-Fi CSI-Based Activity Recognition Under Environmental Shift and Structured Measurement Loss</a></b><br><sub>How gaps in Wi-Fi measurements and changes of setting affect a classifier.</sub></td>
 <td valign="top"><img src="assets/crimson/ab-format-preprint.svg" width="96" alt="Preprint"><br><sub>Preprints.org</sub></td>
 </tr>
 <tr>
 <td valign="top"><b>2026</b></td>
-<td valign="top"><b><a href="https://doi.org/10.5281/zenodo.22003109">AFRICA-ZT-EDU: A Policy-Centric Zero-Trust and Privacy-Preserving Architecture for Cross-Border Digital Education in Africa</a></b></td>
+<td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-shield-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-shield-light.svg"><img src="assets/editorial/icon-shield-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b><a href="https://doi.org/10.5281/zenodo.22003109">AFRICA-ZT-EDU: A Policy-Centric Zero-Trust and Privacy-Preserving Architecture for Cross-Border Digital Education in Africa</a></b><br><sub>Access policies for student data shared across national borders.</sub></td>
 <td valign="top"><img src="assets/crimson/ab-format-software.svg" width="96" alt="Research software"><br><sub>Zenodo</sub></td>
 </tr>
 <tr>
 <td valign="top"><b>2026</b></td>
-<td valign="top"><b><a href="https://www.ruaafikriya.net/fr/articles/c3d7ff05-9284-4491-9f29-6b64d57e90a3">فقه الأمن السيبراني الأسري وتحديات السيادة الرقمية: مقاربة تأصيلية في ضوء القواعد الفقهية والتشريعات القانونية</a></b></td>
+<td valign="top" dir="rtl" align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-journal-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-journal-light.svg"><img src="assets/editorial/icon-journal-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b><a href="https://www.ruaafikriya.net/fr/articles/c3d7ff05-9284-4491-9f29-6b64d57e90a3">فقه الأمن السيبراني الأسري وتحديات السيادة الرقمية: مقاربة تأصيلية في ضوء القواعد الفقهية والتشريعات القانونية</a></b><br><sub>الخصوصية الأسرية والسيادة الرقمية في الفقه والقانون.</sub></td>
 <td valign="top"><img src="assets/crimson/ab-format-article.svg" width="89" alt="Journal article"><br><sub>مجلة رؤى فكرية · issue 2</sub></td>
 </tr>
 <tr>
 <td valign="top"><b>2026</b></td>
-<td valign="top"><b><a href="https://doi.org/10.31219/osf.io/vd8ye_v1">Risk to Obligation Mapping in Family Cybersecurity Jurisprudence: A Normative-Operational Supplement</a></b></td>
+<td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-record-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-record-light.svg"><img src="assets/editorial/icon-record-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b><a href="https://doi.org/10.31219/osf.io/vd8ye_v1">Risk to Obligation Mapping in Family Cybersecurity Jurisprudence: A Normative-Operational Supplement</a></b><br><sub>Connecting online risks to the responsibilities of family members.</sub></td>
 <td valign="top"><img src="assets/crimson/ab-format-preprint.svg" width="96" alt="Preprint"><br><sub>OSF</sub></td>
 </tr>
 <tr>
 <td valign="top"><b>2026</b></td>
-<td valign="top"><b><a href="https://doi.org/10.2139/ssrn.6099606">Family Cybersecurity Jurisprudence (FCJ): A Foundational Interdisciplinary Framework Integrating Islamic Legal Theory, Cybersecurity Engineering, and Digital Family Psychology</a></b></td>
+<td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-academic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-academic-light.svg"><img src="assets/editorial/icon-academic-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b><a href="https://doi.org/10.2139/ssrn.6099606">Family Cybersecurity Jurisprudence (FCJ): A Foundational Interdisciplinary Framework Integrating Islamic Legal Theory, Cybersecurity Engineering, and Digital Family Psychology</a></b><br><sub>Where Islamic legal theory, security engineering and family psychology meet.</sub></td>
 <td valign="top"><img src="assets/crimson/ab-format-preprint.svg" width="96" alt="Preprint"><br><sub>SSRN; <a href="https://doi.org/10.31219/osf.io/yhmgx_v1">OSF version</a></sub></td>
 </tr>
 <tr>
 <td valign="top"><b>2026</b></td>
-<td valign="top"><b><a href="https://doi.org/10.21203/rs.3.rs-8812364/v1">Entropy-Driven Gradient Stability in Large Language Models: A Non-Equilibrium Thermodynamic Framework for Reinforcement Learning Optimization</a></b></td>
+<td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-cpu-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-cpu-light.svg"><img src="assets/editorial/icon-cpu-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b><a href="https://doi.org/10.21203/rs.3.rs-8812364/v1">Entropy-Driven Gradient Stability in Large Language Models: A Non-Equilibrium Thermodynamic Framework for Reinforcement Learning Optimization</a></b><br><sub>Using thermodynamics to study stability during language model training.</sub></td>
 <td valign="top"><img src="assets/crimson/ab-format-preprint.svg" width="96" alt="Preprint"><br><sub>Research Square</sub></td>
 </tr>
 <tr>
 <td valign="top"><b>2026</b></td>
-<td valign="top"><b><a href="https://doi.org/10.36227/techrxiv.176948811.18136133/v1">Quantifying Vulnerability in Sociotechnical Family Systems: A Centrality-Based Mitigation Framework</a></b></td>
+<td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-link-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-link-light.svg"><img src="assets/editorial/icon-link-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b><a href="https://doi.org/10.36227/techrxiv.176948811.18136133/v1">Quantifying Vulnerability in Sociotechnical Family Systems: A Centrality-Based Mitigation Framework</a></b><br><sub>Which connections in a household network matter most for risk reduction?</sub></td>
 <td valign="top"><img src="assets/crimson/ab-format-preprint.svg" width="96" alt="Preprint"><br><sub>TechRxiv</sub></td>
 </tr>
 <tr>
 <td valign="top"><b>2026</b></td>
-<td valign="top"><b><a href="https://doi.org/10.2139/ssrn.5935436">The Sovereign Home Protocol: Re-Engineering Digital Immunity Through Embedded Network Isolation and the Axiological Dimension of Privacy</a></b></td>
+<td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-projects-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-projects-light.svg"><img src="assets/editorial/icon-projects-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b><a href="https://doi.org/10.2139/ssrn.5935436">The Sovereign Home Protocol: Re-Engineering Digital Immunity Through Embedded Network Isolation and the Axiological Dimension of Privacy</a></b><br><sub>Network isolation and the meaning of privacy in the connected home.</sub></td>
 <td valign="top"><img src="assets/crimson/ab-format-working.svg" width="131" alt="Working paper"><br><sub>SSRN; written December 2025</sub></td>
 </tr>
 <tr>
 <td valign="top"><b>2025</b></td>
-<td valign="top"><b><a href="https://doi.org/10.5281/zenodo.17167669">الطفولة الرقمية في المغرب: الذكاء الاصطناعي والذكاء العاطفي من منظور فقه الأمن السيبراني الأسري</a></b></td>
+<td valign="top" dir="rtl" align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-users-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-users-light.svg"><img src="assets/editorial/icon-users-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b><a href="https://doi.org/10.5281/zenodo.17167669">الطفولة الرقمية في المغرب: الذكاء الاصطناعي والذكاء العاطفي من منظور فقه الأمن السيبراني الأسري</a></b><br><sub>كيف يتفاعل الأطفال في المغرب مع الذكاء الاصطناعي على المستوى العاطفي؟</sub></td>
 <td valign="top"><img src="assets/crimson/ab-format-proposal.svg" width="96" alt="Research proposal"><br><sub>Zenodo</sub></td>
 </tr>
 <tr>
 <td valign="top"><b>2025</b></td>
-<td valign="top"><b><a href="https://doi.org/10.5281/zenodo.17108085">دليل فقه الأمن السيبراني الأسري</a></b></td>
+<td valign="top" dir="rtl" align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-book-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-book-light.svg"><img src="assets/editorial/icon-book-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b><a href="https://doi.org/10.5281/zenodo.17108085">دليل فقه الأمن السيبراني الأسري</a></b><br><sub>إرشادات عملية للأسر تجمع بين الحماية التقنية والتربية والضوابط الشرعية.</sub></td>
 <td valign="top"><img src="assets/crimson/ab-format-guide.svg" width="88" alt="Guide"><br><sub>Zenodo; <a href="https://doi.org/10.13140/RG.2.2.25358.42566">ResearchGate version</a></sub></td>
 </tr>
 <tr>
 <td valign="top"><b>2025</b></td>
-<td valign="top"><b><a href="https://doi.org/10.13140/RG.2.2.20973.50406">ترند Ghibli Style في عصر الذكاء الاصطناعي: قراءة تحليلية بين الإبداع والتأثير الاجتماعي في سياق مشروع Veo Google</a></b></td>
+<td valign="top" dir="rtl" align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-idea-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-idea-light.svg"><img src="assets/editorial/icon-idea-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b><a href="https://doi.org/10.13140/RG.2.2.20973.50406">ترند Ghibli Style في عصر الذكاء الاصطناعي: قراءة تحليلية بين الإبداع والتأثير الاجتماعي في سياق مشروع Veo Google</a></b><br><sub>قراءة في الإبداع والأثر الاجتماعي للصور المنتجة بالذكاء الاصطناعي.</sub></td>
 <td valign="top"><img src="assets/crimson/ab-format-manuscript.svg" width="110" alt="Research manuscript"><br><sub>ResearchGate</sub></td>
 </tr>
 </tbody>
@@ -469,7 +467,7 @@ Author: **Abdessamad Bourkibate**.
 </picture>
 </h3>
 
-My connected research profiles and publication records. Select a platform to open the corresponding profile or work.
+Find my publications, software releases and author profiles on the platforms below.
 
 <p align="center">
 <a href="https://orcid.org/0009-0000-6186-8071"><picture>  <source media="(prefers-color-scheme: dark)" srcset="assets/editorial/network-orcid-dark.svg">  <source media="(prefers-color-scheme: light)" srcset="assets/editorial/network-orcid-light.svg">  <img src="assets/editorial/network-orcid-light.svg" width="170" alt="ORCID"></picture></a>
@@ -494,6 +492,33 @@ My connected research profiles and publication records. Select a platform to ope
 <a href="https://doi.org/10.36227/techrxiv.176948811.18136133/v1"><picture>  <source media="(prefers-color-scheme: dark)" srcset="assets/editorial/network-techrxiv-dark.svg">  <source media="(prefers-color-scheme: light)" srcset="assets/editorial/network-techrxiv-light.svg">  <img src="assets/editorial/network-techrxiv-light.svg" width="170" alt="TechRxiv"></picture></a>
 </p>
 
+<a id="public-records"></a>
+
+**Professional role, training and research index**
+
+<table width="100%">
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://www.asmhafrica.com/ar/faculty"><img src="https://www.google.com/s2/favicons?domain=asmhafrica.com&amp;sz=64" height="30" alt="ASMH Africa logo"><br><b>ASMH Africa</b></a><br><sub>Director of Pedagogical Innovation and Digital Transformation</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://welc.wipo.int/lms/verify/index.php?q=3t0CiWyovo"><img src="https://www.google.com/s2/favicons?domain=wipo.int&amp;sz=64" height="30" alt="WIPO Academy logo"><br><b>WIPO Academy</b></a><br><sub>DL-101 · General Course on Intellectual Property</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://www.scilit.com/scholars/019f2a3f975d738a884ecbc12e9d93dd"><img src="https://www.google.com/s2/favicons?domain=scilit.com&amp;sz=64" height="30" alt="Scilit logo"><br><b>Scilit</b></a><br><sub>Author index · Wi-Fi sensing and AI</sub></td>
+</tr>
+</table>
+
+**My book, podcast, software and essays**
+
+<table width="100%">
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://www.ryefieldbooks.com/books/فقه-الأمن-السيبراني-الأسري/9786630261844"><img src="https://www.google.com/s2/favicons?domain=noor-publishing.com&amp;sz=64" height="30" alt="Noor Publishing logo"><br><b>Noor Publishing</b></a><br><sub>فقه الأمن السيبراني الأسري<br>ISBN 978-66-30-26184-4</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://music.amazon.in/podcasts/e896a927-f8e2-466f-822e-2bf04e78ab5d/فقه-الأمن-السيبراني-الأسري"><img src="https://www.google.com/s2/favicons?domain=music.amazon.com&amp;sz=64" height="30" alt="Amazon Music logo"><br><b>Amazon Music</b></a><br><sub>فقه الأمن السيبراني الأسري<br>Arabic podcast</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://lanfrica.com/en/record/github-abdessamad-bourkibate-africa-zt-edu-reproducible-research"><img src="https://www.google.com/s2/favicons?domain=lanfrica.com&amp;sz=64" height="30" alt="Lanfrica logo"><br><b>Lanfrica</b></a><br><sub>AFRICA-ZT-EDU software record</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://portal.arid.my/Community/31da2931-5533-4687-90ea-cebf3859beae.pdf"><img src="https://arid.sfo3.cdn.digitaloceanspaces.com/Arid/images/logo.png" width="105" alt="ARID logo"><br><b>ARID</b></a><br><sub>Digital childhood in Morocco · Arabic paper</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://io.hsoub.com/tech/174663-فقه-الأمن-السيبراني-الأسري-رؤية-ثورية-لعصر-الرقمنة-بتأسيس-عبد-الصمد-بوركيبات"><img src="https://io.hsoubcdn.com/assets/favicon-c68fc3ea.png" height="30" alt="Hsoub I/O logo"><br><b>Hsoub I/O</b></a><br><sub>Family cybersecurity · Arabic essay</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://medium.com/@bourkibate.abdessamad/family-cybersecurity-jurisprudence-a-revolutionary-vision-for-the-digital-age-2e55f98d9607"><img src="https://miro.medium.com/v2/resize:fill:304:304/10fd5c419ac61637245384e7099e131627900034828f4f386bdaa47a74eae156" height="30" alt="Medium logo"><br><b>Medium</b></a><br><sub>Family cybersecurity · English essay</sub></td>
+</tr>
+</table>
+
 **Professional network**
 
 <p align="center">
@@ -509,7 +534,7 @@ My connected research profiles and publication records. Select a platform to ope
 </picture>
 </h3>
 
-I welcome focused collaboration in the following areas:
+I welcome collaborations on reproducible experiments, secure learning platforms and the digital safety of families.
 
 <table width="100%">
 <thead>
@@ -547,3 +572,4 @@ For research or professional enquiries: **[a.bourkibate@share-in.ma](mailto:a.bo
 For software questions, use the relevant repository's issue tracker and include a clear description and reproduction steps.
 
 <p align="center"><b>Abdessamad Bourkibate</b><br><sub>Software & Cybersecurity Engineer · AI & EdTech · Casablanca, Morocco</sub><br><a href="https://orcid.org/0009-0000-6186-8071"><sub>ORCID 0009-0000-6186-8071</sub></a></p>
+
