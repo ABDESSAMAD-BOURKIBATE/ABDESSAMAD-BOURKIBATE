@@ -23,7 +23,7 @@
 </picture>
 </h3>
 
-I’m **Abdessamad Bourkibate**, a **Software & Cybersecurity Engineer** at **Share'In Holding** in Casablanca, Morocco. I build learning platforms and study two questions about them. When can we trust a model’s predictions? How much personal data does a service really need?
+I’m **Abdessamad Bourkibate**, a **Software & Cybersecurity Engineer** at **Share'In Holding** in Casablanca, Morocco. When I build learning platforms, I keep coming back to two questions. How much personal data does a service really need? When can we trust a model’s predictions?
 
 I’m pursuing undergraduate studies in **Computer Science at the University of the People** in the United States and **Quranic Studies at Al Madinah International University** in Malaysia. One field helps me test what a system can do. The other shapes the questions I ask about privacy, responsibility and online harm.
 
@@ -494,23 +494,18 @@ Find my publications, software releases and author profiles on the platforms bel
 
 <a id="public-records"></a>
 
-**Professional role, training and research index**
+**Where to find my work**
 
 <table width="100%">
 <tr>
 <td width="33%" align="center" valign="top"><a href="https://www.asmhafrica.com/ar/faculty"><img src="https://www.google.com/s2/favicons?domain=asmhafrica.com&amp;sz=64" height="30" alt="ASMH Africa logo"><br><b>ASMH Africa</b></a><br><sub>Director of Pedagogical Innovation and Digital Transformation</sub></td>
 <td width="33%" align="center" valign="top"><a href="https://welc.wipo.int/lms/verify/index.php?q=3t0CiWyovo"><img src="https://www.google.com/s2/favicons?domain=wipo.int&amp;sz=64" height="30" alt="WIPO Academy logo"><br><b>WIPO Academy</b></a><br><sub>DL-101 · General Course on Intellectual Property</sub></td>
-<td width="33%" align="center" valign="top"><a href="https://www.scilit.com/scholars/019f2a3f975d738a884ecbc12e9d93dd"><img src="https://www.google.com/s2/favicons?domain=scilit.com&amp;sz=64" height="30" alt="Scilit logo"><br><b>Scilit</b></a><br><sub>Author index · Wi-Fi sensing and AI</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://www.scilit.com/scholars/019f2a3f975d738a884ecbc12e9d93dd"><img src="assets/crimson/ab-scilit.svg" height="30" alt="Scilit logo"><br><b>Scilit</b></a><br><sub>Author index · Wi-Fi sensing and AI</sub></td>
 </tr>
-</table>
-
-**My book, podcast, software and essays**
-
-<table width="100%">
 <tr>
 <td width="33%" align="center" valign="top"><a href="https://www.ryefieldbooks.com/books/فقه-الأمن-السيبراني-الأسري/9786630261844"><img src="https://www.google.com/s2/favicons?domain=noor-publishing.com&amp;sz=64" height="30" alt="Noor Publishing logo"><br><b>Noor Publishing</b></a><br><sub>فقه الأمن السيبراني الأسري<br>ISBN 978-66-30-26184-4</sub></td>
 <td width="33%" align="center" valign="top"><a href="https://music.amazon.in/podcasts/e896a927-f8e2-466f-822e-2bf04e78ab5d/فقه-الأمن-السيبراني-الأسري"><img src="https://www.google.com/s2/favicons?domain=music.amazon.com&amp;sz=64" height="30" alt="Amazon Music logo"><br><b>Amazon Music</b></a><br><sub>فقه الأمن السيبراني الأسري<br>Arabic podcast</sub></td>
-<td width="33%" align="center" valign="top"><a href="https://lanfrica.com/en/record/github-abdessamad-bourkibate-africa-zt-edu-reproducible-research"><img src="https://www.google.com/s2/favicons?domain=lanfrica.com&amp;sz=64" height="30" alt="Lanfrica logo"><br><b>Lanfrica</b></a><br><sub>AFRICA-ZT-EDU software record</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://lanfrica.com/en/record/github-abdessamad-bourkibate-africa-zt-edu-reproducible-research"><img src="https://www.google.com/s2/favicons?domain=lanfrica.com&amp;sz=64" height="30" alt="Lanfrica logo"><br><b>Lanfrica</b></a><br><sub>AFRICA-ZT-EDU · Research software</sub></td>
 </tr>
 <tr>
 <td width="33%" align="center" valign="top"><a href="https://portal.arid.my/Community/31da2931-5533-4687-90ea-cebf3859beae.pdf"><img src="https://arid.sfo3.cdn.digitaloceanspaces.com/Arid/images/logo.png" width="105" alt="ARID logo"><br><b>ARID</b></a><br><sub>Digital childhood in Morocco · Arabic paper</sub></td>
@@ -572,4 +567,5 @@ For research or professional enquiries: **[a.bourkibate@share-in.ma](mailto:a.bo
 For software questions, use the relevant repository's issue tracker and include a clear description and reproduction steps.
 
 <p align="center"><b>Abdessamad Bourkibate</b><br><sub>Software & Cybersecurity Engineer · AI & EdTech · Casablanca, Morocco</sub><br><a href="https://orcid.org/0009-0000-6186-8071"><sub>ORCID 0009-0000-6186-8071</sub></a></p>
+
 
