@@ -7,9 +7,16 @@
 </a>
 
 <a id="listen"></a>
-<p align="center" dir="rtl"><strong>للاستماع بالعربية، اضغط على زر التشغيل ثم فعّل الصوت من رمز السماعة 🔊</strong></p>
+<details align="center">
+<summary><picture><source srcset="https://github.com/user-attachments/assets/118d30fd-39b3-4664-8454-f3f970c83d84" type="image/svg+xml"><img width="298" src="https://github.com/user-attachments/assets/118d30fd-39b3-4664-8454-f3f970c83d84" alt="تشغيل النبذة الصوتية بالعربية"></picture></summary>
 
-https://github.com/user-attachments/assets/a82b0602-7085-4d34-8cd1-7cfb8427e1e7
+<div align="center">
+
+https://github.com/user-attachments/assets/3c1fc1ca-566f-4b1e-b36a-b02d564b1c98
+
+</div>
+
+</details>
 
 <p align="center"><a href="#profile"><img src="assets/crimson/ab-links.svg#nav-profile" width="174" alt="Profile"></a>&nbsp; <a href="#path"><img src="assets/crimson/ab-links.svg#nav-path" width="174" alt="Academic path"></a>&nbsp; <a href="#projects"><img src="assets/crimson/ab-links.svg#nav-projects" width="174" alt="Projects"></a></p>
 
