@@ -6,14 +6,6 @@
 </picture>
 </a>
 
-<a id="listen"></a>
-
-<div align="center">
-
-https://github.com/user-attachments/assets/3c1fc1ca-566f-4b1e-b36a-b02d564b1c98
-
-</div>
-
 <p align="center"><a href="#profile"><img src="assets/crimson/ab-links.svg#nav-profile" width="174" alt="Profile"></a>&nbsp; <a href="#path"><img src="assets/crimson/ab-links.svg#nav-path" width="174" alt="Academic path"></a>&nbsp; <a href="#projects"><img src="assets/crimson/ab-links.svg#nav-projects" width="174" alt="Projects"></a></p>
 
 <p align="center"><a href="#technology"><img src="assets/crimson/ab-links.svg#nav-technology" width="174" alt="Languages &amp; tools"></a>&nbsp; <a href="#publications"><img src="assets/crimson/ab-links.svg#nav-publications" width="174" alt="Publications"></a>&nbsp; <a href="docs/CV.md"><img src="assets/crimson/ab-links.svg#nav-cv" width="174" alt="Research CV"></a></p>
