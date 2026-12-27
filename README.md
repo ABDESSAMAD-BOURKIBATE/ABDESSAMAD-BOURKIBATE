@@ -6,6 +6,11 @@
 </picture>
 </a>
 
+<a id="listen"></a>
+<p align="center" dir="rtl"><strong>للاستماع بالعربية، اضغط على زر التشغيل ثم فعّل الصوت من رمز السماعة 🔊</strong></p>
+
+https://github.com/user-attachments/assets/a82b0602-7085-4d34-8cd1-7cfb8427e1e7
+
 <p align="center"><a href="#profile"><img src="assets/crimson/ab-links.svg#nav-profile" width="174" alt="Profile"></a>&nbsp; <a href="#path"><img src="assets/crimson/ab-links.svg#nav-path" width="174" alt="Academic path"></a>&nbsp; <a href="#projects"><img src="assets/crimson/ab-links.svg#nav-projects" width="174" alt="Projects"></a></p>
 
 <p align="center"><a href="#technology"><img src="assets/crimson/ab-links.svg#nav-technology" width="174" alt="Languages &amp; tools"></a>&nbsp; <a href="#publications"><img src="assets/crimson/ab-links.svg#nav-publications" width="174" alt="Publications"></a>&nbsp; <a href="docs/CV.md"><img src="assets/crimson/ab-links.svg#nav-cv" width="174" alt="Research CV"></a></p>
