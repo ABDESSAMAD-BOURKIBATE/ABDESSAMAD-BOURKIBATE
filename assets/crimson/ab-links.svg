@@ -136,7 +136,7 @@
 </g>
 <g class="key" id="hsoub">
   <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 19 19 5M6 5h13v13"/></g>
-  <text x="111.5" y="25" font-size="15">Hsoub I/O</text>
+  <text x="111.5" y="25" font-size="15">Hsoub</text>
 </g>
 <g class="key" id="medium">
   <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 19 19 5M6 5h13v13"/></g>
