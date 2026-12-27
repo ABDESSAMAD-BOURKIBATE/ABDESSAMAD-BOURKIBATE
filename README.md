@@ -38,18 +38,23 @@ Three projects put these questions into practice. **MIRA-CSI** tests how missing
 </picture>
 </h3>
 
-<p><a href="https://tryhackme.com/p/bourkibate.abdessamad"><img src="assets/crimson/ab-tryhackme.svg" width="33" alt=""></a>&nbsp; <a href="https://tryhackme.com/p/bourkibate.abdessamad" title="TryHackMe"><img src="assets/crimson/ab-links.svg#train" width="150" alt="TryHackMe"></a><br>
-Top 1% overall &nbsp;·&nbsp; Diamond League &nbsp;·&nbsp; 42-day streak</p>
-
-I won my weekly TryHackMe group **five weeks in a row**, from Bronze through Sapphire. I then placed third in Ruby and advanced to Diamond.
+<p align="center"><a href="https://tryhackme.com/p/bourkibate.abdessamad"><img src="assets/crimson/ab-tryhackme.svg" width="40" alt=""></a>&nbsp; <a href="https://tryhackme.com/p/bourkibate.abdessamad" title="TryHackMe"><img src="assets/crimson/ab-links.svg#train" width="184" alt="TryHackMe"></a></p>
 
 <p align="center">
-<a href="assets/crimson/thm-bronze.png"><img src="assets/crimson/thm-bronze.png" height="108" alt="Bronze League · First place · 4,574 points · 16 Nov 2026" title="Bronze · 1st · 4,574 points"></a>
-<a href="assets/crimson/thm-silver.png"><img src="assets/crimson/thm-silver.png" height="108" alt="Silver League · First place · 4,800 points · 23 Nov 2026" title="Silver · 1st · 4,800 points"></a>
-<a href="assets/crimson/thm-gold.png"><img src="assets/crimson/thm-gold.png" height="108" alt="Gold League · First place · 8,130 points · 30 Nov 2026" title="Gold · 1st · 8,130 points"></a>
-<a href="assets/crimson/thm-platinum.png"><img src="assets/crimson/thm-platinum.png" height="108" alt="Platinum League · First place · 3,158 points · 7 Dec 2026" title="Platinum · 1st · 3,158 points"></a>
-<a href="assets/crimson/thm-sapphire.png"><img src="assets/crimson/thm-sapphire.png" height="108" alt="Sapphire League · First place · 6,706 points · 14 Dec 2026" title="Sapphire · 1st · 6,706 points"></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-honors.svg#rank-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-honors.svg#rank-light"><img src="assets/crimson/ab-honors.svg#rank-light" width="236" alt="Top 1% overall"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-honors.svg#diamond-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-honors.svg#diamond-light"><img src="assets/crimson/ab-honors.svg#diamond-light" width="236" alt="Diamond League"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-honors.svg#streak-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-honors.svg#streak-light"><img src="assets/crimson/ab-honors.svg#streak-light" width="236" alt="42-day streak"></picture>
 </p>
+
+<p align="center">
+<a href="assets/crimson/thm-bronze.png"><img src="assets/crimson/thm-bronze.png" height="120" alt="Bronze League · First place · 4,574 points · 16 Nov 2026" title="Bronze · 1st · 4,574 points"></a>
+<a href="assets/crimson/thm-silver.png"><img src="assets/crimson/thm-silver.png" height="120" alt="Silver League · First place · 4,800 points · 23 Nov 2026" title="Silver · 1st · 4,800 points"></a>
+<a href="assets/crimson/thm-gold.png"><img src="assets/crimson/thm-gold.png" height="120" alt="Gold League · First place · 8,130 points · 30 Nov 2026" title="Gold · 1st · 8,130 points"></a>
+<a href="assets/crimson/thm-platinum.png"><img src="assets/crimson/thm-platinum.png" height="120" alt="Platinum League · First place · 3,158 points · 7 Dec 2026" title="Platinum · 1st · 3,158 points"></a>
+<a href="assets/crimson/thm-sapphire.png"><img src="assets/crimson/thm-sapphire.png" height="120" alt="Sapphire League · First place · 6,706 points · 14 Dec 2026" title="Sapphire · 1st · 6,706 points"></a>
+</p>
+
+<p align="center"><strong>Five consecutive first-place finishes</strong> in my weekly groups, from Bronze through Sapphire.<br>I placed third in Ruby and advanced to the Diamond League.</p>
 
 <details>
 <summary><b>Weekly results</b> · November and December 2026</summary>
@@ -67,13 +72,65 @@ My TryHackMe capability score reached **88** by 27 December 2026.
 
 </details>
 
-<p><a href="https://leetcode.com/u/bourkibate-abdessamad/"><img src="assets/crimson/ab-leetcode.svg" width="33" alt=""></a>&nbsp; <a href="https://leetcode.com/u/bourkibate-abdessamad/" title="LeetCode"><img src="assets/crimson/ab-links.svg#leetcode" width="150" alt="LeetCode"></a><br>
-<strong>393 problems solved</strong> &nbsp;·&nbsp; 6 badges<br>
-140 easy, 198 medium and 55 hard problems as of 27 December 2026.</p>
+<p align="center"><a href="https://leetcode.com/u/bourkibate-abdessamad/"><img src="assets/crimson/ab-leetcode.svg" width="40" alt=""></a>&nbsp; <a href="https://leetcode.com/u/bourkibate-abdessamad/" title="LeetCode"><img src="assets/crimson/ab-links.svg#leetcode" width="184" alt="LeetCode"></a></p>
 
-<p><a href="https://app.hackthebox.com/users/4295029"><img src="assets/crimson/ab-hackthebox.svg" width="33" alt=""></a>&nbsp; <a href="https://app.hackthebox.com/users/4295029" title="Hack The Box"><img src="assets/crimson/ab-links.svg#htb" width="150" alt="Hack The Box"></a><br>
-<strong>Level 40</strong> on 8 December 2026<br>
-I earned the System Sentinel, Trust Forger and Crypto Breaker badges through training in Windows fundamentals, public key infrastructure and ransomware threat hunting.</p>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-honors.svg#solved-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-honors.svg#solved-light"><img src="assets/crimson/ab-honors.svg#solved-light" width="236" alt="393 problems solved"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-honors.svg#hard-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-honors.svg#hard-light"><img src="assets/crimson/ab-honors.svg#hard-light" width="236" alt="55 hard problems"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-honors.svg#earned-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-honors.svg#earned-light"><img src="assets/crimson/ab-honors.svg#earned-light" width="236" alt="6 badges earned"></picture>
+</p>
+
+<p align="center">
+<a href="https://leetcode.com/u/bourkibate-abdessamad/" title="Mathematical Insight · 23 Jan 2026"><img src="https://assets.leetcode.com/static_assets/others/Quest_Math_Large.png" width="112" alt="Mathematical Insight"></a>
+<a href="https://leetcode.com/u/bourkibate-abdessamad/" title="Architecture Builder · 13 Jan 2026"><img src="https://assets.leetcode.com/static_assets/others/Quest_Architecture_Large.png" width="112" alt="Architecture Builder"></a>
+<a href="https://leetcode.com/u/bourkibate-abdessamad/" title="Data Navigator · 4 Dec 2025"><img src="https://assets.leetcode.com/static_assets/others/Quest_Data_Large.png" width="112" alt="Data Navigator"></a>
+<a href="https://leetcode.com/u/bourkibate-abdessamad/" title="Top Interview 150 · 3 Nov 2025"><img src="https://assets.leetcode.com/static_assets/others/Top_100_Liked-1.png" width="112" alt="Top Interview 150"></a>
+<a href="https://leetcode.com/u/bourkibate-abdessamad/" title="Top SQL 50 · 11 Oct 2025"><img src="https://assets.leetcode.com/static_assets/others/Top_SQL_50.png" width="112" alt="Top SQL 50"></a>
+<a href="https://leetcode.com/u/bourkibate-abdessamad/" title="Introduction to Pandas · 10 Oct 2025"><img src="https://assets.leetcode.com/static_assets/others/Introduction_to_Pandas_Badge.png" width="112" alt="Introduction to Pandas"></a>
+</p>
+
+<p align="center"><strong>140 easy · 198 medium · 55 hard</strong> as of 27 December 2026</p>
+
+<details>
+<summary><b>LeetCode awards and solutions</b></summary>
+
+| Award | Earned |
+| --- | --- |
+| Mathematical Insight | 23 Jan 2026 |
+| Architecture Builder | 13 Jan 2026 |
+| Data Navigator | 4 Dec 2025 |
+| Top Interview 150 | 3 Nov 2025 |
+| Top SQL 50 | 11 Oct 2025 |
+| Introduction to Pandas | 10 Oct 2025 |
+
+My solutions include 209 problems in Python 3, 98 in C++, 58 in MySQL, 30 in JavaScript and 4 in Bash. Some problems have solutions in more than one language.
+
+</details>
+
+<p align="center"><a href="https://app.hackthebox.com/users/4295029"><img src="assets/crimson/ab-hackthebox.svg" width="40" alt=""></a>&nbsp; <a href="https://app.hackthebox.com/users/4295029" title="Hack The Box"><img src="assets/crimson/ab-links.svg#htb" width="184" alt="Hack The Box"></a></p>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-honors.svg#level-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-honors.svg#level-light"><img src="assets/crimson/ab-honors.svg#level-light" width="234" alt="Level 40 on 8 December 2026"></picture>
+</p>
+
+<p align="center">
+<a href="https://app.hackthebox.com/users/4295029" title="Powering Up · 2026-12-01"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-honors.svg#badge-0-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-honors.svg#badge-0-light"><img src="assets/crimson/ab-honors.svg#badge-0-light" width="237" alt="Powering Up · 2026-12-01"></picture></a>
+<a href="https://app.hackthebox.com/users/4295029" title="Wow, That Was A SOCer · 2026-11-28"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-honors.svg#badge-1-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-honors.svg#badge-1-light"><img src="assets/crimson/ab-honors.svg#badge-1-light" width="237" alt="Wow, That Was A SOCer · 2026-11-28"></picture></a>
+<a href="https://app.hackthebox.com/users/4295029" title="Investigator In The Making · 2026-11-28"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-honors.svg#badge-2-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-honors.svg#badge-2-light"><img src="assets/crimson/ab-honors.svg#badge-2-light" width="237" alt="Investigator In The Making · 2026-11-28"></picture></a>
+</p>
+
+<p align="center">I earned the System Sentinel, Trust Forger and Crypto Breaker badges through training in Windows fundamentals, public key infrastructure and ransomware threat hunting.</p>
+
+<details>
+<summary><b>Hack The Box badge dates</b></summary>
+
+| Badge | Earned |
+| --- | --- |
+| Powering Up | 1 Dec 2026 |
+| Wow, That Was A SOCer | 28 Nov 2026 |
+| Investigator In The Making | 28 Nov 2026 |
+
+</details>
 
 <a id="path"></a>
 <h3>
@@ -172,7 +229,17 @@ Computer Science provides a foundation for designing and evaluating digital syst
 
 **How can a family protect a child online while respecting their privacy?** I draw on cybersecurity, Islamic legal thought and digital ethics to explore digital childhood, household privacy and the use of AI at home.
 
-Across these projects, I ask how we can test a system’s reliability and explain its limits to the people who rely on it.
+<h4><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-cpu-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-cpu-light.svg"><img src="assets/editorial/icon-cpu-light.svg" width="20" height="20" alt=""></picture>&nbsp; Language models and optimisation</h4>
+
+**Why can training become unstable?** In my preprint on gradient stability, I use ideas from thermodynamics to examine the role of entropy in reinforcement learning for large language models.
+
+<h4><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-projects-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-projects-light.svg"><img src="assets/editorial/icon-projects-light.svg" width="20" height="20" alt=""></picture>&nbsp; Urban infrastructure and simulation</h4>
+
+**What happens when a power outage interrupts other city services?** In CivicShield, I model how failures can spread between power, water, traffic, emergency response and healthcare systems.
+
+<h4><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-link-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-link-light.svg"><img src="assets/editorial/icon-link-light.svg" width="20" height="20" alt=""></picture>&nbsp; Decision models for connected homes</h4>
+
+**When should a smart home isolate a device?** HCM-Engine combines an anomaly score with trust and device dependencies. Each decision can be traced back to the inputs that led to it.
 
 <a id="projects"></a>
 <h3>
@@ -230,15 +297,51 @@ The preprint reports what happened when measurements were lost in groups and whe
 
 <a href="https://github.com/ABDESSAMAD-BOURKIBATE/FamilySec-Pro" title="Repository"><img src="assets/crimson/ab-links.svg#repository" width="155" alt="Repository"></a>
 
-<details>
-<summary><b>Additional software projects</b></summary>
+<h4><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-cpu-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-cpu-light.svg"><img src="assets/editorial/icon-cpu-light.svg" width="20" height="20" alt=""></picture>&nbsp; Systems and desktop software</h4>
 
-- <a href="https://github.com/ABDESSAMAD-BOURKIBATE/polaris" title="POLARIS"><img src="assets/crimson/ab-links.svg#polaris" width="155" alt="POLARIS"></a> — a cyber-intelligence interface and simulation project.
-- <a href="https://github.com/ABDESSAMAD-BOURKIBATE/CyberGuardPlatform" title="CyberGuardPlatform"><img src="assets/crimson/ab-links.svg#cyber" width="155" alt="CyberGuardPlatform"></a> — CyberGuardPlatform, a cybersecurity software repository.
-- <a href="https://github.com/ABDESSAMAD-BOURKIBATE/RoohVerse" title="RoohVerse"><img src="assets/crimson/ab-links.svg#rooh" width="155" alt="RoohVerse"></a> — a digital application connecting practical features with Islamic culture.
-<a href="https://github.com/ABDESSAMAD-BOURKIBATE?tab=repositories" title="Browse all public repositories"><img src="assets/crimson/ab-links.svg#repos" width="155" alt="Browse all public repositories"></a>
+<table width="100%">
+<thead><tr><th align="left">Project</th><th align="left">What I built</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td valign="middle"><b>CivicShield</b></td><td>An Ada simulation of five connected city services with a JavaFX dashboard.</td><td align="center" width="124"><a href="https://github.com/ABDESSAMAD-BOURKIBATE/CivicShield" title="Open CivicShield"><img src="assets/crimson/ab-tags.svg#action-code" width="110" alt="CivicShield source"></a></td></tr>
+<tr><td valign="middle"><b>POLARIS</b></td><td>A Rust monitoring component, Python API and TypeScript dashboard for visualising system activity.</td><td align="center" width="124"><a href="https://github.com/ABDESSAMAD-BOURKIBATE/polaris" title="Open POLARIS"><img src="assets/crimson/ab-tags.svg#action-code" width="110" alt="POLARIS source"></a></td></tr>
+<tr><td valign="middle"><b>HCM-Engine</b></td><td>A Python decision engine for connected homes that can allow, defer or contain a device event.</td><td align="center" width="124"><a href="https://github.com/ABDESSAMAD-BOURKIBATE/hcm-engine" title="Open HCM-Engine"><img src="assets/crimson/ab-tags.svg#action-code" width="110" alt="HCM-Engine source"></a></td></tr>
+</tbody>
+</table>
 
-</details>
+<h4><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-users-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-users-light.svg"><img src="assets/editorial/icon-users-light.svg" width="20" height="20" alt=""></picture>&nbsp; Mobile and workplace applications</h4>
+
+<table width="100%">
+<thead><tr><th align="left">Project</th><th align="left">What I built</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td valign="middle"><b>HappyNation</b></td><td>Workplace surveys with a Flutter client, Laravel API and React dashboards.</td><td align="center" width="124"><a href="https://github.com/ABDESSAMAD-BOURKIBATE/HappyNation" title="Open HappyNation"><img src="assets/crimson/ab-tags.svg#action-code" width="110" alt="HappyNation source"></a></td></tr>
+<tr><td valign="middle"><b>RAWQ</b></td><td>A Quran study platform with a React web interface and an Android app built with Capacitor.</td><td align="center" width="124"><a href="https://github.com/ABDESSAMAD-BOURKIBATE/platform-rawq" title="Open RAWQ"><img src="assets/crimson/ab-tags.svg#action-code" width="110" alt="RAWQ source"></a></td></tr>
+<tr><td valign="middle"><b>RoohVerse</b></td><td>A web app that brings together prayer times, Qibla direction and local weather.</td><td align="center" width="124"><a href="https://github.com/ABDESSAMAD-BOURKIBATE/RoohVerse" title="Open RoohVerse"><img src="assets/crimson/ab-tags.svg#action-code" width="110" alt="RoohVerse source"></a></td></tr>
+</tbody>
+</table>
+
+<h4><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-code-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-code-light.svg"><img src="assets/editorial/icon-code-light.svg" width="20" height="20" alt=""></picture>&nbsp; Websites and interactive experiences</h4>
+
+<table width="100%">
+<thead><tr><th align="left">Project</th><th align="left">What I built</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td valign="middle"><b>Personal website</b></td><td>A portfolio with dedicated pages for projects, publications, certifications and experience.</td><td align="center" width="124"><a href="https://github.com/ABDESSAMAD-BOURKIBATE/personal-website" title="Open Personal website"><img src="assets/crimson/ab-tags.svg#action-code" width="110" alt="Personal website source"></a></td></tr>
+<tr><td valign="middle"><b>BabyFiqh AI</b></td><td>An Arabic learning website with stories, educational games and audio for children.</td><td align="center" width="124"><a href="https://github.com/ABDESSAMAD-BOURKIBATE/babyfiqh-ai" title="Open BabyFiqh AI"><img src="assets/crimson/ab-tags.svg#action-code" width="110" alt="BabyFiqh AI source"></a></td></tr>
+<tr><td valign="middle"><b>Bubble Slingshot</b></td><td>A browser game that uses hand gestures to aim and release a virtual slingshot.</td><td align="center" width="124"><a href="https://github.com/ABDESSAMAD-BOURKIBATE/Bubble-Slingshot" title="Open Bubble Slingshot"><img src="assets/crimson/ab-tags.svg#action-code" width="110" alt="Bubble Slingshot source"></a></td></tr>
+</tbody>
+</table>
+
+<h4><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-idea-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-idea-light.svg"><img src="assets/editorial/icon-idea-light.svg" width="20" height="20" alt=""></picture>&nbsp; AI, language and data applications</h4>
+
+<table width="100%">
+<thead><tr><th align="left">Project</th><th align="left">What I built</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td valign="middle"><b>LangChain QA Bot</b></td><td>A notebook that retrieves relevant passages from documents to help answer questions.</td><td align="center" width="124"><a href="https://github.com/ABDESSAMAD-BOURKIBATE/LangChain-LLM-QA-Bot" title="Open LangChain QA Bot"><img src="assets/crimson/ab-tags.svg#action-code" width="110" alt="LangChain QA Bot source"></a></td></tr>
+<tr><td valign="middle"><b>Human Insight AI</b></td><td>A web interface and FastAPI service for exploring intent and emotion in text.</td><td align="center" width="124"><a href="https://github.com/ABDESSAMAD-BOURKIBATE/Human-Insight-AI" title="Open Human Insight AI"><img src="assets/crimson/ab-tags.svg#action-code" width="110" alt="Human Insight AI source"></a></td></tr>
+<tr><td valign="middle"><b>PostgreSQL exercises</b></td><td>SQL exercises on relational tables, student records, customers and orders.</td><td align="center" width="124"><a href="https://github.com/ABDESSAMAD-BOURKIBATE/Exercises-PostgreSQL" title="Open PostgreSQL exercises"><img src="assets/crimson/ab-tags.svg#action-code" width="110" alt="PostgreSQL exercises source"></a></td></tr>
+</tbody>
+</table>
+
+<p align="center"><a href="https://github.com/ABDESSAMAD-BOURKIBATE/CyberGuardPlatform" title="CyberGuardPlatform"><img src="assets/crimson/ab-links.svg#cyber" width="155" alt="CyberGuardPlatform"></a> &nbsp; <a href="https://github.com/ABDESSAMAD-BOURKIBATE?tab=repositories" title="Browse all public repositories"><img src="assets/crimson/ab-links.svg#repos" width="155" alt="Browse all public repositories"></a></p>
 
 <a id="technology"></a>
 <h3>
@@ -249,124 +352,152 @@ The preprint reports what happened when measurements were lost in groups and whe
 </picture>
 </h3>
 
-I use these languages and tools across research software and application development.
+<h4>Languages in my projects and coding practice</h4>
 
-**Programming languages**
+Select a language to see an example. My public work ranges from the Ada simulation in **CivicShield** to the Dart mobile client in **HappyNation**. My C++ solutions are on LeetCode.
 
-<p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/editorial/tech-python-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/editorial/tech-python-light.svg">
-  <img src="assets/editorial/tech-python-light.svg" width="155" alt="Python">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/editorial/tech-javascript-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/editorial/tech-javascript-light.svg">
-  <img src="assets/editorial/tech-javascript-light.svg" width="155" alt="JavaScript">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/editorial/tech-typescript-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/editorial/tech-typescript-light.svg">
-  <img src="assets/editorial/tech-typescript-light.svg" width="155" alt="TypeScript">
-</picture>
+<p align="center">
+<a href="https://github.com/ABDESSAMAD-BOURKIBATE/mira-csi" title="Python · mira-csi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#python-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#python-light"><img src="assets/crimson/ab-stack.svg#python-light" width="183" alt="Python"></picture></a>
+<a href="https://github.com/ABDESSAMAD-BOURKIBATE/personal-website" title="JavaScript · personal-website"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#javascript-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#javascript-light"><img src="assets/crimson/ab-stack.svg#javascript-light" width="183" alt="JavaScript"></picture></a>
+<a href="https://github.com/ABDESSAMAD-BOURKIBATE/platform-rawq" title="TypeScript · platform-rawq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#typescript-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#typescript-light"><img src="assets/crimson/ab-stack.svg#typescript-light" width="183" alt="TypeScript"></picture></a>
+<a href="https://leetcode.com/u/bourkibate-abdessamad/" title="C++ · LeetCode"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#cplusplus-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#cplusplus-light"><img src="assets/crimson/ab-stack.svg#cplusplus-light" width="183" alt="C++"></picture></a>
 </p>
 
-**Machine learning & scientific computing**
-
-<p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/editorial/tech-pytorch-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/editorial/tech-pytorch-light.svg">
-  <img src="assets/editorial/tech-pytorch-light.svg" width="155" alt="PyTorch">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/editorial/tech-scikitlearn-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/editorial/tech-scikitlearn-light.svg">
-  <img src="assets/editorial/tech-scikitlearn-light.svg" width="155" alt="scikit-learn">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/editorial/tech-numpy-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/editorial/tech-numpy-light.svg">
-  <img src="assets/editorial/tech-numpy-light.svg" width="155" alt="NumPy">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/editorial/tech-pandas-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/editorial/tech-pandas-light.svg">
-  <img src="assets/editorial/tech-pandas-light.svg" width="155" alt="pandas">
-</picture>
+<p align="center">
+<a href="https://github.com/ABDESSAMAD-BOURKIBATE/CivicShield" title="Java · CivicShield"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#java-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#java-light"><img src="assets/crimson/ab-stack.svg#java-light" width="183" alt="Java"></picture></a>
+<a href="https://github.com/ABDESSAMAD-BOURKIBATE/CivicShield" title="Ada · CivicShield"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#ada-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#ada-light"><img src="assets/crimson/ab-stack.svg#ada-light" width="183" alt="Ada"></picture></a>
+<a href="https://github.com/ABDESSAMAD-BOURKIBATE/polaris" title="Rust · polaris"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#rust-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#rust-light"><img src="assets/crimson/ab-stack.svg#rust-light" width="183" alt="Rust"></picture></a>
+<a href="https://github.com/ABDESSAMAD-BOURKIBATE/HappyNation" title="Dart · HappyNation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#dart-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#dart-light"><img src="assets/crimson/ab-stack.svg#dart-light" width="183" alt="Dart"></picture></a>
 </p>
 
-**Application development**
-
-<p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/editorial/tech-react-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/editorial/tech-react-light.svg">
-  <img src="assets/editorial/tech-react-light.svg" width="155" alt="React">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/editorial/tech-django-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/editorial/tech-django-light.svg">
-  <img src="assets/editorial/tech-django-light.svg" width="155" alt="Django">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/editorial/tech-flask-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/editorial/tech-flask-light.svg">
-  <img src="assets/editorial/tech-flask-light.svg" width="155" alt="Flask">
-</picture>
+<p align="center">
+<a href="https://github.com/ABDESSAMAD-BOURKIBATE/HappyNation" title="PHP · HappyNation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#php-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#php-light"><img src="assets/crimson/ab-stack.svg#php-light" width="183" alt="PHP"></picture></a>
+<a href="https://github.com/ABDESSAMAD-BOURKIBATE/FamilySec-Pro" title="Bash · FamilySec-Pro"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#bash-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#bash-light"><img src="assets/crimson/ab-stack.svg#bash-light" width="183" alt="Bash"></picture></a>
+<a href="https://github.com/ABDESSAMAD-BOURKIBATE/CivicShield" title="PowerShell · CivicShield"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#powershell-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#powershell-light"><img src="assets/crimson/ab-stack.svg#powershell-light" width="183" alt="PowerShell"></picture></a>
+<a href="https://github.com/ABDESSAMAD-BOURKIBATE/Exercises-PostgreSQL" title="SQL · MySQL · Exercises-PostgreSQL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#mysql-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#mysql-light"><img src="assets/crimson/ab-stack.svg#mysql-light" width="183" alt="SQL · MySQL"></picture></a>
 </p>
 
-**Research & engineering workflow**
+<h4>Research and scientific computing</h4>
 
-<p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/editorial/tech-git-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/editorial/tech-git-light.svg">
-  <img src="assets/editorial/tech-git-light.svg" width="155" alt="Git">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/editorial/tech-docker-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/editorial/tech-docker-light.svg">
-  <img src="assets/editorial/tech-docker-light.svg" width="155" alt="Docker">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/editorial/tech-jupyter-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/editorial/tech-jupyter-light.svg">
-  <img src="assets/editorial/tech-jupyter-light.svg" width="155" alt="Jupyter">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/editorial/tech-latex-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/editorial/tech-latex-light.svg">
-  <img src="assets/editorial/tech-latex-light.svg" width="155" alt="LaTeX">
-</picture>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#pytorch-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#pytorch-light"><img src="assets/crimson/ab-stack.svg#pytorch-light" width="156" alt="PyTorch"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#scikitlearn-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#scikitlearn-light"><img src="assets/crimson/ab-stack.svg#scikitlearn-light" width="156" alt="scikit-learn"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#numpy-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#numpy-light"><img src="assets/crimson/ab-stack.svg#numpy-light" width="156" alt="NumPy"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#pandas-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#pandas-light"><img src="assets/crimson/ab-stack.svg#pandas-light" width="156" alt="pandas"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#matplotlib-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#matplotlib-light"><img src="assets/crimson/ab-stack.svg#matplotlib-light" width="156" alt="Matplotlib"></picture>
 </p>
 
-<table width="100%">
-<thead>
-<tr>
-<th align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-tool-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-tool-light.svg"><img src="assets/editorial/icon-tool-light.svg" width="16" height="16" alt=""></picture>&nbsp; Work area</th>
-<th align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-code-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-code-light.svg"><img src="assets/editorial/icon-code-light.svg" width="16" height="16" alt=""></picture>&nbsp; Languages, tools and practice</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-cpu-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-cpu-light.svg"><img src="assets/editorial/icon-cpu-light.svg" width="16" height="16" alt=""></picture> <b>Research software</b></td>
-<td valign="top">Python · numerical computing · machine-learning workflows</td>
-</tr>
-<tr>
-<td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-code-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-code-light.svg"><img src="assets/editorial/icon-code-light.svg" width="16" height="16" alt=""></picture> <b>Applications</b></td>
-<td valign="top">JavaScript · TypeScript · React · Django · Flask</td>
-</tr>
-<tr>
-<td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-record-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-record-light.svg"><img src="assets/editorial/icon-record-light.svg" width="16" height="16" alt=""></picture> <b>Reproducibility</b></td>
-<td valign="top">Git · Jupyter notebooks</td>
-</tr>
-<tr>
-<td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-paper-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-paper-light.svg"><img src="assets/editorial/icon-paper-light.svg" width="16" height="16" alt=""></picture> <b>Scientific communication</b></td>
-<td valign="top">LaTeX · research records · citation files</td>
-</tr>
-</tbody>
-</table>
+<h4>Websites and interfaces</h4>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#react-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#react-light"><img src="assets/crimson/ab-stack.svg#react-light" width="156" alt="React"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#vitejs-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#vitejs-light"><img src="assets/crimson/ab-stack.svg#vitejs-light" width="156" alt="Vite"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#tailwindcss-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#tailwindcss-light"><img src="assets/crimson/ab-stack.svg#tailwindcss-light" width="156" alt="Tailwind CSS"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#html5-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#html5-light"><img src="assets/crimson/ab-stack.svg#html5-light" width="156" alt="HTML5"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#css3-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#css3-light"><img src="assets/crimson/ab-stack.svg#css3-light" width="156" alt="CSS3"></picture>
+</p>
+
+<h4>APIs, web frameworks and databases</h4>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#fastapi-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#fastapi-light"><img src="assets/crimson/ab-stack.svg#fastapi-light" width="183" alt="FastAPI"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#nodejs-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#nodejs-light"><img src="assets/crimson/ab-stack.svg#nodejs-light" width="183" alt="Node.js"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#express-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#express-light"><img src="assets/crimson/ab-stack.svg#express-light" width="183" alt="Express"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#laravel-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#laravel-light"><img src="assets/crimson/ab-stack.svg#laravel-light" width="183" alt="Laravel"></picture>
+</p>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#django-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#django-light"><img src="assets/crimson/ab-stack.svg#django-light" width="183" alt="Django"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#flask-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#flask-light"><img src="assets/crimson/ab-stack.svg#flask-light" width="183" alt="Flask"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#postgresql-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#postgresql-light"><img src="assets/crimson/ab-stack.svg#postgresql-light" width="183" alt="PostgreSQL"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#sqlite-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#sqlite-light"><img src="assets/crimson/ab-stack.svg#sqlite-light" width="183" alt="SQLite"></picture>
+</p>
+
+<h4>Mobile apps and build tools</h4>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#flutter-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#flutter-light"><img src="assets/crimson/ab-stack.svg#flutter-light" width="156" alt="Flutter"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#android-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#android-light"><img src="assets/crimson/ab-stack.svg#android-light" width="156" alt="Android"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#capacitor-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#capacitor-light"><img src="assets/crimson/ab-stack.svg#capacitor-light" width="156" alt="Capacitor"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#gradle-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#gradle-light"><img src="assets/crimson/ab-stack.svg#gradle-light" width="156" alt="Gradle"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#maven-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#maven-light"><img src="assets/crimson/ab-stack.svg#maven-light" width="156" alt="Maven"></picture>
+</p>
+
+<h4>Development, deployment and research publishing</h4>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#git-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#git-light"><img src="assets/crimson/ab-stack.svg#git-light" width="156" alt="Git"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#docker-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#docker-light"><img src="assets/crimson/ab-stack.svg#docker-light" width="156" alt="Docker"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#jupyter-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#jupyter-light"><img src="assets/crimson/ab-stack.svg#jupyter-light" width="156" alt="Jupyter"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#latex-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#latex-light"><img src="assets/crimson/ab-stack.svg#latex-light" width="156" alt="LaTeX"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#windows11-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#windows11-light"><img src="assets/crimson/ab-stack.svg#windows11-light" width="156" alt="Windows"></picture>
+</p>
+
+<a id="language-guide"></a>
+
+<h3>30 more programming languages by field</h3>
+
+A reference by application area. For examples from my own work, see the project links above.
+
+<h4>Numerical computing and scientific modelling</h4>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#r-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#r-light"><img src="assets/crimson/ab-stack.svg#r-light" width="156" alt="R"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#julia-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#julia-light"><img src="assets/crimson/ab-stack.svg#julia-light" width="156" alt="Julia"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#matlab-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#matlab-light"><img src="assets/crimson/ab-stack.svg#matlab-light" width="156" alt="MATLAB"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#fortran-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#fortran-light"><img src="assets/crimson/ab-stack.svg#fortran-light" width="156" alt="Fortran"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#wolfram-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#wolfram-light"><img src="assets/crimson/ab-stack.svg#wolfram-light" width="156" alt="Wolfram Language"></picture>
+</p>
+
+<h4>Systems programming and native services</h4>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#c-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#c-light"><img src="assets/crimson/ab-stack.svg#c-light" width="156" alt="C"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#go-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#go-light"><img src="assets/crimson/ab-stack.svg#go-light" width="156" alt="Go"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#zig-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#zig-light"><img src="assets/crimson/ab-stack.svg#zig-light" width="156" alt="Zig"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#nim-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#nim-light"><img src="assets/crimson/ab-stack.svg#nim-light" width="156" alt="Nim"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#crystal-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#crystal-light"><img src="assets/crimson/ab-stack.svg#crystal-light" width="156" alt="Crystal"></picture>
+</p>
+
+<h4>Mobile and desktop development</h4>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#kotlin-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#kotlin-light"><img src="assets/crimson/ab-stack.svg#kotlin-light" width="156" alt="Kotlin"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#swift-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#swift-light"><img src="assets/crimson/ab-stack.svg#swift-light" width="156" alt="Swift"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#csharp-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#csharp-light"><img src="assets/crimson/ab-stack.svg#csharp-light" width="156" alt="C#"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#objectivec-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#objectivec-light"><img src="assets/crimson/ab-stack.svg#objectivec-light" width="156" alt="Objective-C"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#fsharp-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#fsharp-light"><img src="assets/crimson/ab-stack.svg#fsharp-light" width="156" alt="F#"></picture>
+</p>
+
+<h4>Web services and concurrent applications</h4>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#ruby-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#ruby-light"><img src="assets/crimson/ab-stack.svg#ruby-light" width="156" alt="Ruby"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#scala-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#scala-light"><img src="assets/crimson/ab-stack.svg#scala-light" width="156" alt="Scala"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#erlang-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#erlang-light"><img src="assets/crimson/ab-stack.svg#erlang-light" width="156" alt="Erlang"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#elixir-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#elixir-light"><img src="assets/crimson/ab-stack.svg#elixir-light" width="156" alt="Elixir"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#clojure-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#clojure-light"><img src="assets/crimson/ab-stack.svg#clojure-light" width="156" alt="Clojure"></picture>
+</p>
+
+<h4>Functional programming and language design</h4>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#haskell-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#haskell-light"><img src="assets/crimson/ab-stack.svg#haskell-light" width="156" alt="Haskell"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#ocaml-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#ocaml-light"><img src="assets/crimson/ab-stack.svg#ocaml-light" width="156" alt="OCaml"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#racket-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#racket-light"><img src="assets/crimson/ab-stack.svg#racket-light" width="156" alt="Racket"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#elm-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#elm-light"><img src="assets/crimson/ab-stack.svg#elm-light" width="156" alt="Elm"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#purescript-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#purescript-light"><img src="assets/crimson/ab-stack.svg#purescript-light" width="156" alt="PureScript"></picture>
+</p>
+
+<h4>Scripting, automation and cross-platform tools</h4>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#lua-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#lua-light"><img src="assets/crimson/ab-stack.svg#lua-light" width="156" alt="Lua"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#perl-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#perl-light"><img src="assets/crimson/ab-stack.svg#perl-light" width="156" alt="Perl"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#groovy-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#groovy-light"><img src="assets/crimson/ab-stack.svg#groovy-light" width="156" alt="Groovy"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#haxe-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#haxe-light"><img src="assets/crimson/ab-stack.svg#haxe-light" width="156" alt="Haxe"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-stack.svg#coffeescript-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-stack.svg#coffeescript-light"><img src="assets/crimson/ab-stack.svg#coffeescript-light" width="156" alt="CoffeeScript"></picture>
+</p>
 
 <a id="publications"></a>
 <h3>
