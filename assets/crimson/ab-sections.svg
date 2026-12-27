@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="76" viewBox="0 0 1200 76" role="img">
+<title>Abdessamad Bourkibate · Profile sections</title>
+<defs>
+  <linearGradient id="dark" x2="0" y2="1"><stop stop-color="#ff5c4d"/><stop offset=".64" stop-color="#ff3327"/><stop offset="1" stop-color="#e51912"/></linearGradient>
+  <linearGradient id="light" x2="0" y2="1"><stop stop-color="#d6120c"/><stop offset="1" stop-color="#850409"/></linearGradient>
+  <filter id="glow" x="-8%" y="-80%" width="116%" height="260%" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="0" stdDeviation="5" flood-color="#df1005" flood-opacity=".31"/></filter>
+</defs>
+<style>
+  text{display:none;font:700 40px 'Segoe UI',Arial,sans-serif;letter-spacing:-.72px;fill:url(#light)}
+  .night{fill:url(#dark);filter:url(#glow)}
+  text:target{display:inline}
+</style>
+<text id="profile-dark" class="night" x="5" y="53">Profile &amp; perspective</text>
+<text id="profile-light" class="day" x="5" y="53">Profile &amp; perspective</text>
+<text id="path-dark" class="night" x="5" y="53">Professional &amp; academic path</text>
+<text id="path-light" class="day" x="5" y="53">Professional &amp; academic path</text>
+<text id="research-dark" class="night" x="5" y="53">Research directions</text>
+<text id="research-light" class="day" x="5" y="53">Research directions</text>
+<text id="projects-dark" class="night" x="5" y="53">Engineering &amp; research projects</text>
+<text id="projects-light" class="day" x="5" y="53">Engineering &amp; research projects</text>
+<text id="technology-dark" class="night" x="5" y="53">Languages &amp; tools</text>
+<text id="technology-light" class="day" x="5" y="53">Languages &amp; tools</text>
+<text id="publications-dark" class="night" x="5" y="53">Publications &amp; research outputs</text>
+<text id="publications-light" class="day" x="5" y="53">Publications &amp; research outputs</text>
+<text id="network-dark" class="night" x="5" y="53">Research presence</text>
+<text id="network-light" class="day" x="5" y="53">Research presence</text>
+<text id="collaboration-dark" class="night" x="5" y="53">Collaboration &amp; contact</text>
+<text id="collaboration-light" class="day" x="5" y="53">Collaboration &amp; contact</text>
+<text id="results-dark" class="night" x="5" y="53">Competition &amp; training</text>
+<text id="results-light" class="day" x="5" y="53">Competition &amp; training</text>
+</svg>
