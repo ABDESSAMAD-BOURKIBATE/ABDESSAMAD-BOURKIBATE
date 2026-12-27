@@ -10,7 +10,11 @@
 
 <p align="center"><a href="#technology"><img src="assets/crimson/ab-links.svg#nav-technology" width="174" alt="Languages &amp; tools"></a>&nbsp; <a href="#publications"><img src="assets/crimson/ab-links.svg#nav-publications" width="174" alt="Publications"></a>&nbsp; <a href="docs/CV.md"><img src="assets/crimson/ab-links.svg#nav-cv" width="174" alt="Research CV"></a></p>
 
-<p align="center"><a href="docs/Abdessamad-Bourkibate-Professional-CV.pdf"><img src="assets/crimson/ab-links.svg#action-professional-cv" width="174" alt="Download professional CV (PDF)"></a></p>
+<p align="center">
+<a href="#network" title="Research impact and author profiles"><img src="assets/crimson/ab-sources.svg#impact" width="174" alt="Research impact"></a>
+<a href="#public-records" title="Book, podcast and public records"><img src="assets/crimson/ab-sources.svg#directory" width="174" alt="Public records"></a>
+<a href="docs/Abdessamad-Bourkibate-Professional-CV.pdf"><img src="assets/crimson/ab-links.svg#action-professional-cv" width="174" alt="Download professional CV (PDF)"></a>
+</p>
 
 <a id="profile"></a>
 <h3>
@@ -343,6 +347,45 @@ The preprint reports what happened when measurements were lost in groups and whe
 
 <p align="center"><a href="https://github.com/ABDESSAMAD-BOURKIBATE/CyberGuardPlatform" title="CyberGuardPlatform"><img src="assets/crimson/ab-links.svg#cyber" width="155" alt="CyberGuardPlatform"></a> &nbsp; <a href="https://github.com/ABDESSAMAD-BOURKIBATE?tab=repositories" title="Browse all public repositories"><img src="assets/crimson/ab-links.svg#repos" width="155" alt="Browse all public repositories"></a></p>
 
+<a id="research-software"></a>
+<h4 align="center">Interactive research and datasets</h4>
+
+<table width="100%">
+<tr>
+<td align="center" valign="middle" width="50%"><a href="https://huggingface.co/abdessamad-bourkibate" title="Hugging Face"><img height="31" src="assets/crimson/ab-brands.svg#huggingface" alt="Hugging Face logo"><br><img src="assets/crimson/ab-sources.svg#hug" width="167" alt="Hugging Face"></a></td>
+<td align="center" valign="middle" width="50%"><a href="https://www.kaggle.com/abdessamadbourkibate" title="Kaggle"><img height="31" src="assets/crimson/ab-brands.svg#kaggle" alt="Kaggle logo"><br><img src="assets/crimson/ab-sources.svg#kaggle" width="167" alt="Kaggle"></a></td>
+</tr>
+</table>
+
+<p align="center">I use six Hugging Face Spaces to explore family risk and model training. On Kaggle, I share the Python notebook behind my Family Neuro-Entropy simulation.</p>
+
+<p align="center">
+<a href="https://huggingface.co/spaces/abdessamad-bourkibate/TVO-Laminar-Demo" title="Interactive simulation of thermodynamic viscous optimization"><img src="assets/crimson/ab-sources.svg#tvo" width="161" alt="TVO demo"></a>
+<a href="https://huggingface.co/spaces/abdessamad-bourkibate/fdrsm-1-baseline-stability" title="Family Digital Risk Stabilization Model"><img src="assets/crimson/ab-sources.svg#fdrsm" width="161" alt="FDRSM"></a>
+<a href="https://www.kaggle.com/code/abdessamadbourkibate/family-neuro-entropy-balance-fcj" title="Family Neuro-Entropy · reproducible simulation"><img src="assets/crimson/ab-sources.svg#sim" width="161" alt="Open notebook"></a>
+</p>
+
+<details>
+<summary><b>Model repository and datasets</b></summary>
+
+The TVO repository documents my work on training stability. I also share datasets for family safety alignment and scam detection.
+
+<p align="center">
+<a href="https://huggingface.co/abdessamad-bourkibate/TVO-70B-Laminar-Entropy" title="TVO-70B-Laminar-Entropy repository"><img src="assets/crimson/ab-sources.svg#model" width="161" alt="Model card"></a>
+<a href="https://huggingface.co/datasets/abdessamad-bourkibate/TVO-Laminar-Family-Alignment" title="TVO-Laminar-Family-Alignment"><img src="assets/crimson/ab-sources.svg#align" width="161" alt="Alignment data"></a>
+<a href="https://huggingface.co/datasets/abdessamad-bourkibate/Scam-Religious-Detection" title="Scam-Religious-Detection"><img src="assets/crimson/ab-sources.svg#fraud" width="161" alt="Detection data"></a>
+</p>
+
+</details>
+
+<h4 align="center">Education and team projects</h4>
+
+<table width="100%">
+<tr><td align="center"><a href="https://cybersecurity-fortress-kids.netlify.app/" title="قلعة الأمان · online safety for children"><img src="assets/crimson/ab-sources.svg#castle" width="150" alt="Safety Castle"></a></td><td>I founded <b>قلعة الأمان</b> to help children and families learn about online safety through practical examples.</td></tr>
+<tr><td align="center"><a href="https://www.slideshare.net/slideshow/bio-energized-from-waste-to-energy-1-0-pptx/280676438" title="Bio Energized · From Waste to Energy · project team"><img src="assets/crimson/ab-sources.svg#project" width="150" alt="Bio Energized"></a></td><td>I worked on a team exploring how to turn waste into energy using algae and biological water treatment.</td></tr>
+<tr><td align="center"><a href="https://www.schoolandcollegelistings.com/MA/Mohammedia/257026344160849/%D9%85%D9%86%D8%B5%D8%A9-%D8%B7%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D9%86%D8%AC%D8%A7%D8%AD-%D8%A7%D9%84%D8%B7%D9%84%D8%A7%D8%A8%D9%8A" title="طريق النجاح الطلابي · public education directory"><img src="assets/crimson/ab-sources.svg#students" width="150" alt="Student Success"></a></td><td>I founded <b>طريق النجاح الطلابي</b> to help students find learning opportunities and connect with mentors.</td></tr>
+</table>
+
 <a id="technology"></a>
 <h3>
 <picture>
@@ -599,7 +642,50 @@ Research by **Abdessamad Bourkibate**. Select a red badge to open the original p
 </picture>
 </h3>
 
-Find my publications, software releases and author profiles on the platforms below.
+<p align="center">
+<a href="#citations" title="2 independent studies citing my work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-impact.svg#cite-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-impact.svg#cite-light"><img src="assets/crimson/ab-impact.svg#cite-light" width="236" alt="2 independent studies citing my work"></picture></a>
+<a href="https://www.researchgate.net/profile/Abdessamad-Bourkibate-2" title="639 ResearchGate reads"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-impact.svg#reads-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-impact.svg#reads-light"><img src="assets/crimson/ab-impact.svg#reads-light" width="236" alt="639 ResearchGate reads"></picture></a>
+<a href="#zenodo" title="3 works deposited on Zenodo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/crimson/ab-impact.svg#deposits-dark"><source media="(prefers-color-scheme: light)" srcset="assets/crimson/ab-impact.svg#deposits-light"><img src="assets/crimson/ab-impact.svg#deposits-light" width="236" alt="3 works deposited on Zenodo"></picture></a>
+</p>
+
+<p align="center"><b>Research snapshot · 27 December 2026</b></p>
+
+<a id="citations"></a>
+<h4 align="center">Where other researchers cite my work</h4>
+
+<table width="100%">
+<tr>
+<td align="center" width="25%"><a href="https://doi.org/10.64344/hry.v2i1.109" title="Digital Family Integrity Framework · Miftah Farid and colleagues"><img src="assets/crimson/ab-sources.svg#hairy" width="149" alt="Al Hairy"></a></td>
+<td><b>Family integrity in the age of social media</b><br>Farid and colleagues cite my 2026 framework for family cybersecurity in notes 8 and 28 of their study of Muslim families. The paper examines how social media affects trust and privacy at home.</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="https://jurnal.uin-palangkaraya.ac.id/mdr/article/view/11283" title="Epistemological Dissonance in Islamic Family Fiqh and Digital Ethics among Vocational High School Students"><img src="assets/crimson/ab-sources.svg#mudarris" width="149" alt="Al-Mudarris"></a></td>
+<td><b>Digital ethics in vocational education</b><br>Zuhairiah and Ahmad Rizky cite my 2025 guide in their study of how students apply family ethics online. Their reference links to the guide on Zenodo.</td>
+</tr>
+</table>
+
+<p align="center">Howard Friedman included my paper in the Islamic law section of <i>Recent Articles of Interest</i> on 23 February 2026.</p>
+
+<p align="center">
+<a href="https://religionclause.blogspot.com/2026/02/recent-articles-of-interest_01568408942.html?m=0" title="Read the Religion Clause roundup"><img src="assets/crimson/ab-sources.svg#clause" width="161" alt="Religion Clause"></a>
+</p>
+
+<details>
+<summary><b>Read the citations alongside the original work</b></summary>
+
+<b>Al Hairy</b> · Miftah Farid, Umar Abdul Aziz, Iip Saepul Anwar, Aan Sastra and Syakiroh (2026)<br><i>Digital Family Integrity Framework (DFIF)&#58; An Islamic Family Law Framework for Muslim Families in the Social Media Era</i>
+
+<a href="https://journals.yapilin.com/index.php/hry/article/download/109/77#page=4" title="Full text · note 8"><img src="assets/crimson/ab-sources.svg#pdf" width="161" alt="Full text"></a> &nbsp; <a href="https://doi.org/10.2139/ssrn.6099606" title="My 2026 FCJ preprint"><img src="assets/crimson/ab-sources.svg#ssrn" width="161" alt="SSRN paper"></a>
+
+<b>Al-Mudarris</b> · Zuhairiah and Ahmad Rizky (2026)<br><i>Epistemological Dissonance in Islamic Family Fiqh and Digital Ethics among Vocational High School Students</i>
+
+<a href="https://e-journal.iain-palangkaraya.ac.id/mdr/article/download/11283/3530#page=16" title="Full text · reference list"><img src="assets/crimson/ab-sources.svg#pdf" width="161" alt="Full text"></a> &nbsp; <a href="https://doi.org/10.5281/zenodo.17108085" title="My 2025 family cybersecurity guide"><img src="assets/crimson/ab-sources.svg#privacy" width="161" alt="Family guide"></a>
+
+</details>
+
+<h4 align="center">Author profiles and research indexes</h4>
+
+<p align="center">Find my publications, software releases and author profiles on the platforms below.</p>
 
 <p align="center">
 <a href="https://orcid.org/0009-0000-6186-8071"><picture>  <source media="(prefers-color-scheme: dark)" srcset="assets/editorial/network-orcid-dark.svg">  <source media="(prefers-color-scheme: light)" srcset="assets/editorial/network-orcid-light.svg">  <img src="assets/editorial/network-orcid-light.svg" width="170" alt="ORCID"></picture></a>
@@ -608,6 +694,54 @@ Find my publications, software releases and author profiles on the platforms bel
 <a href="https://sciprofiles.com/profile/4765148"><picture>  <source media="(prefers-color-scheme: dark)" srcset="assets/editorial/network-sciprofiles-dark.svg">  <source media="(prefers-color-scheme: light)" srcset="assets/editorial/network-sciprofiles-light.svg">  <img src="assets/editorial/network-sciprofiles-light.svg" width="170" alt="SciProfiles"></picture></a>
 </p>
 
+<table width="100%">
+<tr>
+<td align="center" valign="middle" width="33%"><a href="https://openalex.org/A5123860206" title="OpenAlex"><img height="31" src="https://www.google.com/s2/favicons?domain=openalex.org&amp;sz=64" alt="OpenAlex logo"><br><img src="assets/crimson/ab-sources.svg#openalex" width="167" alt="OpenAlex"></a></td>
+<td align="center" valign="middle" width="33%"><a href="https://www.semanticscholar.org/author/2588388832" title="Semantic Scholar"><img height="31" src="https://www.google.com/s2/favicons?domain=semanticscholar.org&amp;sz=64" alt="Semantic Scholar logo"><br><img src="assets/crimson/ab-sources.svg#semantic" width="167" alt="Semantic Scholar"></a></td>
+<td align="center" valign="middle" width="33%"><a href="https://api.openaire.eu/search/publications?author=Bourkibate&amp;format=json&amp;size=15" title="OpenAIRE"><img height="31" src="https://www.google.com/s2/favicons?domain=openaire.eu&amp;sz=64" alt="OpenAIRE logo"><br><img src="assets/crimson/ab-sources.svg#openaire" width="167" alt="OpenAIRE"></a></td>
+</tr>
+</table>
+
+<details>
+<summary><b>Publication counts and indexing sources</b></summary>
+
+These figures describe what each service indexed on **27 December 2026**. The same work can appear on multiple platforms or as several versions.
+
+| Source | Public record |
+| :--- | :--- |
+| ORCID | 14 entries, including a book, research software and preprints |
+| Google Scholar | 11 entries, 1 citation and an h-index of 1 |
+| ResearchGate | 12 publications, 639 reads and 1 citation |
+| OpenAlex | 12 records and 2 citations in the expanded index, including 4 records outside the default search |
+| Semantic Scholar | 2 indexed papers on language models and family systems |
+| OpenAIRE | 9 results matching my name and publication titles |
+| Scilit | 6 publications under my author record |
+
+<p align="center">
+<a href="https://api.openalex.org/works?filter=authorships.author.id:A5123860206&amp;include_xpac=true&amp;select=id,title,doi,cited_by_count" title="OpenAlex expanded records · JSON"><img src="assets/crimson/ab-sources.svg#researchdata" width="161" alt="Index data"></a>
+<a href="https://www.semanticscholar.org/paper/20ed1f38970f7330c95bd1aeff2275a027c0bb12" title="Family systems on Semantic Scholar"><img src="assets/crimson/ab-sources.svg#fletters" width="161" alt="Family systems"></a>
+<a href="https://www.semanticscholar.org/paper/3ccaee0d8391cfaf5f74886eedd0dff7308b030a" title="Language models on Semantic Scholar"><img src="assets/crimson/ab-sources.svg#llm" width="161" alt="Language models"></a>
+</p>
+
+Crossref lists six records tied to my ORCID. DataCite returns nine records for my surname, including three pairs of Zenodo identifiers for works and their versions.
+
+<p align="center">
+<a href="https://api.crossref.org/works?filter=orcid:0009-0000-6186-8071&amp;select=DOI,title,author" title="Crossref records for my ORCID · JSON"><img src="assets/crimson/ab-sources.svg#crossref" width="161" alt="Crossref"></a>
+<a href="https://api.datacite.org/dois?query=creators.name:%22Bourkibate%22" title="DataCite records · JSON"><img src="assets/crimson/ab-sources.svg#datacite" width="161" alt="DataCite"></a>
+<a href="https://osf.io/pa3cz/" title="OSF contributor profile"><img src="assets/crimson/ab-sources.svg#osfa" width="161" alt="OSF author"></a>
+</p>
+
+Sciety and DeepDyve also index these preprints.
+
+<p align="center">
+<a href="https://sciety.org/articles/activity/10.31219/osf.io/vd8ye_v1" title="Sciety · Risk to Obligation Mapping"><img src="assets/crimson/ab-sources.svg#sciety" width="161" alt="Sciety"></a>
+<a href="https://sciety.org/articles/activity/10.21203/rs.3.rs-8812364/v1" title="Sciety · Gradient stability in language models"><img src="assets/crimson/ab-sources.svg#scietyai" width="161" alt="AI preprint"></a>
+<a href="https://www.deepdyve.com/lp/unpaywall/family-cybersecurity-jurisprudence-fcj-a-foundational-kPwoQqL0NG" title="DeepDyve · Family Cybersecurity Jurisprudence"><img src="assets/crimson/ab-sources.svg#deepdyve" width="161" alt="DeepDyve"></a>
+<a href="https://www.deepdyve.com/lp/unpaywall/risk-to-obligation-mapping-in-family-cybersecurity-jurisprudence-a-RuiHquy7TP" title="DeepDyve · Risk to Obligation Mapping"><img src="assets/crimson/ab-sources.svg#supp" width="161" alt="FCJ supplement"></a>
+</p>
+
+</details>
+
 <p align="center">
 <a href="https://doi.org/10.5281/zenodo.22003109"><picture>  <source media="(prefers-color-scheme: dark)" srcset="assets/editorial/network-zenodo-dark.svg">  <source media="(prefers-color-scheme: light)" srcset="assets/editorial/network-zenodo-light.svg">  <img src="assets/editorial/network-zenodo-light.svg" width="170" alt="Zenodo software record"></picture></a>
 <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6099606"><picture>  <source media="(prefers-color-scheme: dark)" srcset="assets/editorial/network-ssrn-dark.svg">  <source media="(prefers-color-scheme: light)" srcset="assets/editorial/network-ssrn-light.svg">  <img src="assets/editorial/network-ssrn-light.svg" width="170" alt="SSRN research record"></picture></a>
@@ -615,7 +749,7 @@ Find my publications, software releases and author profiles on the platforms bel
 <a href="https://loop.frontiersin.org/people/3215859/overview"><picture>  <source media="(prefers-color-scheme: dark)" srcset="assets/editorial/network-frontiers-dark.svg">  <source media="(prefers-color-scheme: light)" srcset="assets/editorial/network-frontiers-light.svg">  <img src="assets/editorial/network-frontiers-light.svg" width="170" alt="Frontiers Loop"></picture></a>
 </p>
 
-**Publication repositories**
+<h4 align="center">Publication repositories</h4>
 
 <p align="center">
 <a href="https://www.preprints.org/manuscript/202610.2930"><picture>  <source media="(prefers-color-scheme: dark)" srcset="assets/editorial/network-preprints-dark.svg">  <source media="(prefers-color-scheme: light)" srcset="assets/editorial/network-preprints-light.svg">  <img src="assets/editorial/network-preprints-light.svg" width="170" alt="Preprints.org"></picture></a>
@@ -624,9 +758,33 @@ Find my publications, software releases and author profiles on the platforms bel
 <a href="https://doi.org/10.36227/techrxiv.176948811.18136133/v1"><picture>  <source media="(prefers-color-scheme: dark)" srcset="assets/editorial/network-techrxiv-dark.svg">  <source media="(prefers-color-scheme: light)" srcset="assets/editorial/network-techrxiv-light.svg">  <img src="assets/editorial/network-techrxiv-light.svg" width="170" alt="TechRxiv"></picture></a>
 </p>
 
+<a id="zenodo"></a>
+<h4 align="center">Research archived on Zenodo</h4>
+
+<p align="center">I deposited my education software, research proposal and family cybersecurity guide on Zenodo, the open repository hosted by CERN.</p>
+
+<p align="center">
+<a href="https://doi.org/10.5281/zenodo.22003109" title="Research software · version 1.0.0"><img src="assets/crimson/ab-sources.svg#africa" width="161" alt="AFRICA-ZT-EDU"></a>
+<a href="https://doi.org/10.5281/zenodo.17167669" title="Research proposal · Morocco"><img src="assets/crimson/ab-sources.svg#morocco" width="161" alt="Digital childhood"></a>
+<a href="https://doi.org/10.5281/zenodo.17108085" title="Family Cybersecurity Jurisprudence · 2025 guide"><img src="assets/crimson/ab-sources.svg#privacy" width="161" alt="Family guide"></a>
+<a href="https://about.zenodo.org/infrastructure/" title="How CERN hosts Zenodo"><img src="assets/crimson/ab-sources.svg#infra" width="161" alt="CERN hosting"></a>
+</p>
+
+<details>
+<summary><b>Software, source code and repository records</b></summary>
+
+Lanfrica indexes both the archived software and the source repository for AFRICA-ZT-EDU. They describe the same project.
+
+<p align="center">
+<a href="https://lanfrica.com/en/record/africa-zt-edu-a-policy-centric-zero-trust-and-privacy-preserving-architecture-for-cross-border-digital-education-in-africa" title="Lanfrica · Zenodo software record"><img src="assets/crimson/ab-sources.svg#record" width="161" alt="Program record"></a>
+<a href="https://lanfrica.com/en/record/github-abdessamad-bourkibate-africa-zt-edu-reproducible-research" title="Lanfrica · GitHub record"><img src="assets/crimson/ab-sources.svg#code" width="161" alt="Software release"></a>
+</p>
+
+</details>
+
 <a id="public-records"></a>
 
-**Where to find my work**
+<h4 align="center">Where to find my work</h4>
 
 <table width="100%">
 <tr>
@@ -635,7 +793,7 @@ Find my publications, software releases and author profiles on the platforms bel
 <td width="33%" align="center" valign="middle"><a href="https://www.scilit.com/scholars/019f2a3f975d738a884ecbc12e9d93dd" title="Author index · Wi-Fi sensing and AI"><img src="assets/crimson/ab-scilit.svg" height="30" alt="Scilit logo"><br><img src="assets/crimson/ab-links.svg#scilit" width="161" alt="Scilit"></a></td>
 </tr>
 <tr>
-<td width="33%" align="center" valign="middle"><a href="https://www.ryefieldbooks.com/books/فقه-الأمن-السيبراني-الأسري/9786630261844" title="فقه الأمن السيبراني الأسري · ISBN 978-66-30-26184-4"><img src="https://www.google.com/s2/favicons?domain=noor-publishing.com&amp;sz=64" height="30" alt="Noor Publishing logo"><br><img src="assets/crimson/ab-links.svg#noor" width="161" alt="Noor Publishing"></a></td>
+<td width="33%" align="center" valign="middle"><a href="https://www.noor-publishing.com/catalog/index?locale=gb&amp;page=4" title="فقه الأمن السيبراني الأسري · ISBN 978-66-30-26184-4"><img src="https://www.google.com/s2/favicons?domain=noor-publishing.com&amp;sz=64" height="30" alt="Noor Publishing logo"><br><img src="assets/crimson/ab-links.svg#noor" width="161" alt="Noor Publishing"></a></td>
 <td width="33%" align="center" valign="middle"><a href="https://music.amazon.in/podcasts/e896a927-f8e2-466f-822e-2bf04e78ab5d/فقه-الأمن-السيبراني-الأسري" title="فقه الأمن السيبراني الأسري · Arabic podcast"><img src="https://www.google.com/s2/favicons?domain=music.amazon.com&amp;sz=64" height="30" alt="Amazon Music logo"><br><img src="assets/crimson/ab-links.svg#amazon" width="161" alt="Amazon Music"></a></td>
 <td width="33%" align="center" valign="middle"><a href="https://lanfrica.com/en/record/github-abdessamad-bourkibate-africa-zt-edu-reproducible-research" title="AFRICA-ZT-EDU · Research software"><img src="https://www.google.com/s2/favicons?domain=lanfrica.com&amp;sz=64" height="30" alt="Lanfrica logo"><br><img src="assets/crimson/ab-links.svg#lan" width="161" alt="Lanfrica"></a></td>
 </tr>
@@ -645,6 +803,62 @@ Find my publications, software releases and author profiles on the platforms bel
 <td width="33%" align="center" valign="middle"><a href="https://medium.com/@bourkibate.abdessamad/family-cybersecurity-jurisprudence-a-revolutionary-vision-for-the-digital-age-2e55f98d9607" title="Family cybersecurity · English essay"><img src="https://miro.medium.com/v2/resize:fill:304:304/10fd5c419ac61637245384e7099e131627900034828f4f386bdaa47a74eae156" height="30" alt="Medium logo"><br><img src="assets/crimson/ab-links.svg#medium" width="161" alt="Medium"></a></td>
 </tr>
 </table>
+
+<a id="books"></a>
+<h4 align="center">Book and podcast</h4>
+
+<p align="center"><b>فقه الأمن السيبراني الأسري</b><br>My Arabic book examines how families can balance protection, privacy and responsibility online.<br>Noor Publishing · 2026 · ISBN 978-66-30-26184-4</p>
+
+<p align="center">
+<a href="https://www.morebooks.shop/shop-ui/shop/product/978-66-30-26184-4" title="Publisher link · MoreBooks"><img src="assets/crimson/ab-sources.svg#morebooks" width="161" alt="MoreBooks"></a>
+<a href="https://www.noor-book.com/u/abdessamad-bourkibate-1757216275/books" title="مكتبة نور · author page"><img src="assets/crimson/ab-sources.svg#noorlib" width="161" alt="Noor Library"></a>
+</p>
+
+<p align="center">In the podcast, I discuss family privacy, digital habits and the use of AI at home.</p>
+
+<p align="center">
+<a href="https://open.spotify.com/show/41wWcRG3hK8OcyTRplOsMh"><img height="31" src="assets/crimson/ab-brands.svg#spotify" alt="Spotify logo"><br><img src="assets/crimson/ab-sources.svg#spotify" width="161" alt="Spotify"></a>
+</p>
+
+<details>
+<summary><b>Publisher, bookshops and audio platforms</b></summary>
+
+These catalogues list the same edition of my book.
+
+<p align="center">
+<a href="https://www.ryefieldbooks.com/books/فقه-الأمن-السيبراني-الأسري/9786630261844" title="Ryefield Books"><img src="assets/crimson/ab-sources.svg#rye" width="161" alt="Ryefield Books"></a>
+<a href="https://www.ibs.it/libri-inglese/autori/%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B5%D9%85%D8%AF-%D8%A8%D9%88%D8%B1%D9%83%D9%8A%D8%A8%D8%A7%D8%AA" title="IBS Italia"><img src="assets/crimson/ab-sources.svg#ibs" width="161" alt="IBS Italia"></a>
+<a href="https://www.abebooks.fr/9786630261844/6630261844/plp" title="AbeBooks"><img src="assets/crimson/ab-sources.svg#abe" width="161" alt="AbeBooks"></a>
+</p>
+
+<p align="center">
+<a href="https://www.thriftbooks.com/w/----arabic-edition_159315761583-15751604158916051583-157616081585160316101576/60781934/" title="ThriftBooks"><img src="assets/crimson/ab-sources.svg#thrift" width="161" alt="ThriftBooks"></a>
+<a href="https://www.fishpond.com.au/Books/%D9%81%D9%82%D9%87-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A3%D8%B3%D8%B1%D9%8A-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B5%D9%85%D8%AF-%D8%A8%D9%88%D8%B1%D9%83%D9%8A%D8%A8%D8%A7%D8%AA/9786630261844" title="Fishpond"><img src="assets/crimson/ab-sources.svg#fish" width="161" alt="Fishpond"></a>
+<a href="https://business.walmart.com/ip/1601-1602-1607-1575-1604-1571-1605-1606-1575-1604-1587-1610-1576-1585-1575-1606-1610-Paperback-9786630261844/21274067353" title="Walmart"><img src="assets/crimson/ab-sources.svg#walmart" width="161" alt="Walmart"></a>
+</p>
+
+Listen to the Arabic podcast or browse the episode directory.
+
+<p align="center">
+<a href="https://ar-podcast.com/abdessamad/" title="البودكاست العربي"><img src="assets/crimson/ab-sources.svg#arabpod" width="161" alt="Arab Podcast"></a>
+<a href="https://music.amazon.com/es-us/podcasts/e896a927-f8e2-466f-822e-2bf04e78ab5d/%D9%81%D9%82%D9%87-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A3%D8%B3%D8%B1%D9%8A"><img src="assets/crimson/ab-links.svg#amazon" width="161" alt="Amazon Music"></a>
+</p>
+
+</details>
+
+<details>
+<summary><b>Essays, educational material and public mentions</b></summary>
+
+My introductory essay also appears on Sh3ll, and the SlideShare listing links back to the DOI of my Arabic guide.
+
+<p align="center">
+<a href="https://sh3ll.cloud/xf2/threads/4273/" title="Arabic article · Sh3ll"><img src="assets/crimson/ab-sources.svg#sh3ll" width="161" alt="Sh3ll"></a>
+<a href="https://pt.slideshare.net/slideshow/ss-a995/282955362?nway-content_model=A" title="SlideShare · family cybersecurity guide"><img src="assets/crimson/ab-sources.svg#slides" width="161" alt="SlideShare"></a>
+<a href="https://medium.com/%40bourkibate.abdessamad/cyberbullying-in-light-of-family-cybersecurity-fiqh-92d794ac5907" title="Cyberbullying in Light of Family Cybersecurity Fiqh · Medium"><img src="assets/crimson/ab-sources.svg#medium" width="161" alt="Cyberbullying"></a>
+<a href="https://cybersecurity-fortress-kids.netlify.app/blog/first-blog-post" title="Introducing قلعة الأمان"><img src="assets/crimson/ab-sources.svg#intro" width="161" alt="First article"></a>
+</p>
+
+</details>
 
 **Professional network**
 
