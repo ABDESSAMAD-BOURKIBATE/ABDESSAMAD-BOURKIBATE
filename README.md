@@ -38,7 +38,8 @@ Three projects put these questions into practice. **MIRA-CSI** tests how missing
 </picture>
 </h3>
 
-<p><a href="https://tryhackme.com/p/bourkibate.abdessamad"><img src="assets/crimson/ab-tryhackme.svg" align="absmiddle" width="24" alt=""></a>&nbsp; <a href="https://tryhackme.com/p/bourkibate.abdessamad" title="TryHackMe"><img src="assets/crimson/ab-links.svg#train" width="150" alt="TryHackMe"></a> &nbsp;·&nbsp; Top 1% overall &nbsp;·&nbsp; Diamond League &nbsp;·&nbsp; 42-day streak</p>
+<p><a href="https://tryhackme.com/p/bourkibate.abdessamad"><img src="assets/crimson/ab-tryhackme.svg" width="33" alt=""></a>&nbsp; <a href="https://tryhackme.com/p/bourkibate.abdessamad" title="TryHackMe"><img src="assets/crimson/ab-links.svg#train" width="150" alt="TryHackMe"></a><br>
+Top 1% overall &nbsp;·&nbsp; Diamond League &nbsp;·&nbsp; 42-day streak</p>
 
 I won my weekly TryHackMe group **five weeks in a row**, from Bronze through Sapphire. I then placed third in Ruby and advanced to Diamond.
 
@@ -66,10 +67,12 @@ My TryHackMe capability score reached **88** by 27 December 2026.
 
 </details>
 
-<p><a href="https://leetcode.com/u/bourkibate-abdessamad/"><img src="assets/crimson/ab-leetcode.svg" align="absmiddle" width="24" alt=""></a>&nbsp; <a href="https://leetcode.com/u/bourkibate-abdessamad/" title="LeetCode"><img src="assets/crimson/ab-links.svg#leetcode" width="150" alt="LeetCode"></a> &nbsp;·&nbsp; <strong>393 problems solved</strong> &nbsp;·&nbsp; 6 badges<br>
+<p><a href="https://leetcode.com/u/bourkibate-abdessamad/"><img src="assets/crimson/ab-leetcode.svg" width="33" alt=""></a>&nbsp; <a href="https://leetcode.com/u/bourkibate-abdessamad/" title="LeetCode"><img src="assets/crimson/ab-links.svg#leetcode" width="150" alt="LeetCode"></a><br>
+<strong>393 problems solved</strong> &nbsp;·&nbsp; 6 badges<br>
 140 easy, 198 medium and 55 hard problems as of 27 December 2026.</p>
 
-<p><a href="https://app.hackthebox.com/users/4295029"><img src="assets/crimson/ab-hackthebox.svg" align="absmiddle" width="24" alt=""></a>&nbsp; <a href="https://app.hackthebox.com/users/4295029" title="Hack The Box"><img src="assets/crimson/ab-links.svg#htb" width="150" alt="Hack The Box"></a> &nbsp;·&nbsp; <strong>Level 40</strong> on 8 December 2026<br>
+<p><a href="https://app.hackthebox.com/users/4295029"><img src="assets/crimson/ab-hackthebox.svg" width="33" alt=""></a>&nbsp; <a href="https://app.hackthebox.com/users/4295029" title="Hack The Box"><img src="assets/crimson/ab-links.svg#htb" width="150" alt="Hack The Box"></a><br>
+<strong>Level 40</strong> on 8 December 2026<br>
 I earned the System Sentinel, Trust Forger and Crypto Breaker badges through training in Windows fundamentals, public key infrastructure and ransomware threat hunting.</p>
 
 <a id="path"></a>
@@ -388,57 +391,57 @@ Research by **Abdessamad Bourkibate**. Select a red badge to open the original p
 <tr>
 <td valign="top"><b>2026</b></td>
 <td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-wireless-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-wireless-light.svg"><img src="assets/editorial/icon-wireless-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b>Reliability Assessment of Wi-Fi CSI-Based Activity Recognition Under Environmental Shift and Structured Measurement Loss</b></td>
-<td align="center" valign="top"><a href="https://doi.org/10.20944/preprints202610.2930.v1" title="Open on Preprints.org"><img src="assets/crimson/ab-tags.svg#format-preprint" width="134" alt="Preprint · Preprints.org"></a></td>
+<td align="center" width="158" valign="middle"><a href="https://doi.org/10.20944/preprints202610.2930.v1" title="Open on Preprints.org"><img src="assets/crimson/ab-tags.svg#format-preprint" width="134" alt="Preprint · Preprints.org"></a></td>
 </tr>
 <tr>
 <td valign="top"><b>2026</b></td>
 <td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-shield-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-shield-light.svg"><img src="assets/editorial/icon-shield-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b>AFRICA-ZT-EDU: A Policy-Centric Zero-Trust and Privacy-Preserving Architecture for Cross-Border Digital Education in Africa</b></td>
-<td align="center" valign="top"><a href="https://doi.org/10.5281/zenodo.22003109" title="Open on Zenodo"><img src="assets/crimson/ab-tags.svg#format-software" width="134" alt="Research software · Zenodo"></a></td>
+<td align="center" width="158" valign="middle"><a href="https://doi.org/10.5281/zenodo.22003109" title="Open on Zenodo"><img src="assets/crimson/ab-tags.svg#format-software" width="134" alt="Research software · Zenodo"></a></td>
 </tr>
 <tr>
 <td valign="top"><b>2026</b></td>
 <td valign="top" dir="rtl" align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-journal-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-journal-light.svg"><img src="assets/editorial/icon-journal-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b>فقه الأمن السيبراني الأسري وتحديات السيادة الرقمية: مقاربة تأصيلية في ضوء القواعد الفقهية والتشريعات القانونية</b></td>
-<td align="center" valign="top"><a href="https://www.ruaafikriya.net/fr/articles/c3d7ff05-9284-4491-9f29-6b64d57e90a3" title="Open on مجلة رؤى فكرية · issue 2"><img src="assets/crimson/ab-tags.svg#format-article" width="134" alt="Journal article · مجلة رؤى فكرية · issue 2"></a></td>
+<td align="center" width="158" valign="middle"><a href="https://www.ruaafikriya.net/fr/articles/c3d7ff05-9284-4491-9f29-6b64d57e90a3" title="Open on مجلة رؤى فكرية · issue 2"><img src="assets/crimson/ab-tags.svg#format-article" width="134" alt="Journal article · مجلة رؤى فكرية · issue 2"></a></td>
 </tr>
 <tr>
 <td valign="top"><b>2026</b></td>
 <td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-record-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-record-light.svg"><img src="assets/editorial/icon-record-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b>Risk to Obligation Mapping in Family Cybersecurity Jurisprudence: A Normative-Operational Supplement</b></td>
-<td align="center" valign="top"><a href="https://doi.org/10.31219/osf.io/vd8ye_v1" title="Open on OSF"><img src="assets/crimson/ab-tags.svg#format-preprint" width="134" alt="Preprint · OSF"></a></td>
+<td align="center" width="158" valign="middle"><a href="https://doi.org/10.31219/osf.io/vd8ye_v1" title="Open on OSF"><img src="assets/crimson/ab-tags.svg#format-preprint" width="134" alt="Preprint · OSF"></a></td>
 </tr>
 <tr>
 <td valign="top"><b>2026</b></td>
 <td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-academic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-academic-light.svg"><img src="assets/editorial/icon-academic-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b>Family Cybersecurity Jurisprudence (FCJ): A Foundational Interdisciplinary Framework Integrating Islamic Legal Theory, Cybersecurity Engineering, and Digital Family Psychology</b></td>
-<td align="center" valign="top"><a href="https://doi.org/10.2139/ssrn.6099606" title="Open on SSRN"><img src="assets/crimson/ab-tags.svg#format-preprint" width="134" alt="Preprint · SSRN"></a></td>
+<td align="center" width="158" valign="middle"><a href="https://doi.org/10.2139/ssrn.6099606" title="Open on SSRN"><img src="assets/crimson/ab-tags.svg#format-preprint" width="134" alt="Preprint · SSRN"></a></td>
 </tr>
 <tr>
 <td valign="top"><b>2026</b></td>
 <td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-cpu-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-cpu-light.svg"><img src="assets/editorial/icon-cpu-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b>Entropy-Driven Gradient Stability in Large Language Models: A Non-Equilibrium Thermodynamic Framework for Reinforcement Learning Optimization</b></td>
-<td align="center" valign="top"><a href="https://doi.org/10.21203/rs.3.rs-8812364/v1" title="Open on Research Square"><img src="assets/crimson/ab-tags.svg#format-preprint" width="134" alt="Preprint · Research Square"></a></td>
+<td align="center" width="158" valign="middle"><a href="https://doi.org/10.21203/rs.3.rs-8812364/v1" title="Open on Research Square"><img src="assets/crimson/ab-tags.svg#format-preprint" width="134" alt="Preprint · Research Square"></a></td>
 </tr>
 <tr>
 <td valign="top"><b>2026</b></td>
 <td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-link-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-link-light.svg"><img src="assets/editorial/icon-link-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b>Quantifying Vulnerability in Sociotechnical Family Systems: A Centrality-Based Mitigation Framework</b></td>
-<td align="center" valign="top"><a href="https://doi.org/10.36227/techrxiv.176948811.18136133/v1" title="Open on TechRxiv"><img src="assets/crimson/ab-tags.svg#format-preprint" width="134" alt="Preprint · TechRxiv"></a></td>
+<td align="center" width="158" valign="middle"><a href="https://doi.org/10.36227/techrxiv.176948811.18136133/v1" title="Open on TechRxiv"><img src="assets/crimson/ab-tags.svg#format-preprint" width="134" alt="Preprint · TechRxiv"></a></td>
 </tr>
 <tr>
 <td valign="top"><b>2026</b></td>
 <td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-projects-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-projects-light.svg"><img src="assets/editorial/icon-projects-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b>The Sovereign Home Protocol: Re-Engineering Digital Immunity Through Embedded Network Isolation and the Axiological Dimension of Privacy</b></td>
-<td align="center" valign="top"><a href="https://doi.org/10.2139/ssrn.5935436" title="Open on SSRN"><img src="assets/crimson/ab-tags.svg#format-working" width="134" alt="Working paper · SSRN"></a></td>
+<td align="center" width="158" valign="middle"><a href="https://doi.org/10.2139/ssrn.5935436" title="Open on SSRN"><img src="assets/crimson/ab-tags.svg#format-working" width="134" alt="Working paper · SSRN"></a></td>
 </tr>
 <tr>
 <td valign="top"><b>2025</b></td>
 <td valign="top" dir="rtl" align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-users-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-users-light.svg"><img src="assets/editorial/icon-users-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b>الطفولة الرقمية في المغرب: الذكاء الاصطناعي والذكاء العاطفي من منظور فقه الأمن السيبراني الأسري</b></td>
-<td align="center" valign="top"><a href="https://doi.org/10.5281/zenodo.17167669" title="Open on Zenodo"><img src="assets/crimson/ab-tags.svg#format-proposal" width="134" alt="Research proposal · Zenodo"></a></td>
+<td align="center" width="158" valign="middle"><a href="https://doi.org/10.5281/zenodo.17167669" title="Open on Zenodo"><img src="assets/crimson/ab-tags.svg#format-proposal" width="134" alt="Research proposal · Zenodo"></a></td>
 </tr>
 <tr>
 <td valign="top"><b>2025</b></td>
 <td valign="top" dir="rtl" align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-book-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-book-light.svg"><img src="assets/editorial/icon-book-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b>دليل فقه الأمن السيبراني الأسري</b></td>
-<td align="center" valign="top"><a href="https://doi.org/10.5281/zenodo.17108085" title="Open on Zenodo"><img src="assets/crimson/ab-tags.svg#format-guide" width="134" alt="Guide · Zenodo"></a></td>
+<td align="center" width="158" valign="middle"><a href="https://doi.org/10.5281/zenodo.17108085" title="Open on Zenodo"><img src="assets/crimson/ab-tags.svg#format-guide" width="134" alt="Guide · Zenodo"></a></td>
 </tr>
 <tr>
 <td valign="top"><b>2025</b></td>
 <td valign="top" dir="rtl" align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/icon-idea-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/editorial/icon-idea-light.svg"><img src="assets/editorial/icon-idea-light.svg" width="19" height="19" alt=""></picture>&nbsp; <b>ترند Ghibli Style في عصر الذكاء الاصطناعي: قراءة تحليلية بين الإبداع والتأثير الاجتماعي في سياق مشروع Veo Google</b></td>
-<td align="center" valign="top"><a href="https://doi.org/10.13140/RG.2.2.20973.50406" title="Open on ResearchGate"><img src="assets/crimson/ab-tags.svg#format-manuscript" width="134" alt="Research manuscript · ResearchGate"></a></td>
+<td align="center" width="158" valign="middle"><a href="https://doi.org/10.13140/RG.2.2.20973.50406" title="Open on ResearchGate"><img src="assets/crimson/ab-tags.svg#format-manuscript" width="134" alt="Research manuscript · ResearchGate"></a></td>
 </tr>
 </tbody>
 </table>
@@ -507,7 +510,7 @@ Find my publications, software releases and author profiles on the platforms bel
 </tr>
 <tr>
 <td width="33%" align="center" valign="middle"><a href="https://portal.arid.my/Community/31da2931-5533-4687-90ea-cebf3859beae.pdf" title="Digital childhood in Morocco · Arabic paper"><img src="https://arid.sfo3.cdn.digitaloceanspaces.com/Arid/images/logo.png" width="105" alt="ARID logo"><br><img src="assets/crimson/ab-links.svg#arid" width="161" alt="ARID"></a></td>
-<td width="33%" align="center" valign="middle"><a href="https://io.hsoub.com/tech/174663-فقه-الأمن-السيبراني-الأسري-رؤية-ثورية-لعصر-الرقمنة-بتأسيس-عبد-الصمد-بوركيبات" title="Family cybersecurity · Arabic essay"><img src="https://io.hsoubcdn.com/assets/favicon-c68fc3ea.png" height="30" alt="Hsoub I/O logo"><br><img src="assets/crimson/ab-links.svg#hsoub" width="161" alt="Hsoub I/O"></a></td>
+<td width="33%" align="center" valign="middle"><a href="https://io.hsoub.com/tech/174663-فقه-الأمن-السيبراني-الأسري-رؤية-ثورية-لعصر-الرقمنة-بتأسيس-عبد-الصمد-بوركيبات" title="Family cybersecurity · Arabic essay"><img src="https://io.hsoubcdn.com/assets/favicon-c68fc3ea.png" height="30" alt="Hsoub logo"><br><img src="assets/crimson/ab-links.svg#hsoub" width="161" alt="Hsoub"></a></td>
 <td width="33%" align="center" valign="middle"><a href="https://medium.com/@bourkibate.abdessamad/family-cybersecurity-jurisprudence-a-revolutionary-vision-for-the-digital-age-2e55f98d9607" title="Family cybersecurity · English essay"><img src="https://miro.medium.com/v2/resize:fill:304:304/10fd5c419ac61637245384e7099e131627900034828f4f386bdaa47a74eae156" height="30" alt="Medium logo"><br><img src="assets/crimson/ab-links.svg#medium" width="161" alt="Medium"></a></td>
 </tr>
 </table>
@@ -567,6 +570,3 @@ I welcome collaborations on reproducible experiments, secure learning platforms 
 For software questions, use the relevant repository's issue tracker and include a clear description and reproduction steps.
 
 <p align="center"><b>Abdessamad Bourkibate</b></p>
-
-
-
