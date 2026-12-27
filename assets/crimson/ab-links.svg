@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="184" height="40" viewBox="0 0 184 40" role="img">
+<title>Abdessamad Bourkibate · Profile links</title>
+<defs>
+  <linearGradient id="ruby" x1="0" y1="0" x2="1" y2=".63"><stop stop-color="#b60908"/><stop offset=".38" stop-color="#d81310"/><stop offset="1" stop-color="#810205"/></linearGradient>
+  <linearGradient id="garnet" x2="1" y2="1"><stop stop-color="#800204"/><stop offset="1" stop-color="#430104"/></linearGradient>
+  <linearGradient id="rim" x2=".22" y2="1"><stop stop-color="#fc4233"/><stop offset="1" stop-color="#910706"/></linearGradient>
+  <clipPath id="cut"><rect x=".5" y=".5" width="183" height="39" rx="7"/></clipPath>
+</defs>
+<style>
+  .key { display:none }
+  .key:target { display:inline }
+  .key:target ~ .fallback { display:none }
+  text { fill:white; font-family:'Segoe UI',Arial,sans-serif; font-weight:650; text-anchor:middle }
+  .mark { fill:none; stroke:#fff; stroke-linejoin:round; stroke-linecap:round; stroke-width:1.9 }
+</style>
+<g clip-path="url(#cut)">
+  <rect width="184" height="40" fill="url(#ruby)"/>
+  <rect width="39" height="40" fill="url(#garnet)"/>
+</g>
+<rect x=".5" y=".5" width="183" height="39" rx="7" fill="none" stroke="url(#rim)"/>
+<g class="key" id="nav-profile">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 21v-3a7 7 0 0 1 14 0v3"/></g>
+  <text x="111.5" y="25" font-size="15">Profile</text>
+</g>
+<g class="key" id="nav-path">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="m2 9 10-5 10 5-10 5-10-5ZM6 11v6c4 3 8 3 12 0v-6M22 10v7"/></g>
+  <text x="111.5" y="25" font-size="15">Academic path</text>
+</g>
+<g class="key" id="nav-projects">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M3 6h7l2 3h9v12H3Z"/><path d="m10 13-3 3 3 3m4-6 3 3-3 3"/></g>
+  <text x="111.5" y="25" font-size="15">Projects</text>
+</g>
+<g class="key" id="nav-technology">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-16-2 20"/></g>
+  <text x="111.5" y="25" font-size="14">Languages &amp; tools</text>
+</g>
+<g class="key" id="nav-publications">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 3h11l4 4v14H5Z"/><path d="M16 3v5h4M8 12h9M8 16h9"/></g>
+  <text x="111.5" y="25" font-size="15">Publications</text>
+</g>
+<g class="key" id="nav-cv">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 3h11l4 4v14H5Z"/><circle cx="10" cy="10" r="2"/><path d="M7 16a3 3 0 0 1 6 0m2-3h2m-2 4h2"/></g>
+  <text x="111.5" y="25" font-size="15">Research CV</text>
+</g>
+<g class="key" id="action-professional-cv">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 3h11l4 4v14H5Z"/><circle cx="10" cy="10" r="2"/><path d="M7 16a3 3 0 0 1 6 0m2-3h2m-2 4h2"/></g>
+  <text x="111.5" y="25" font-size="15">Download CV</text>
+</g>
+<g class="key" id="orcid">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 19 19 5M6 5h13v13"/></g>
+  <text x="111.5" y="25" font-size="15">ORCID</text>
+</g>
+<g class="key" id="scholar">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 19 19 5M6 5h13v13"/></g>
+  <text x="111.5" y="25" font-size="15">Google Scholar</text>
+</g>
+<g class="key" id="rg">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 19 19 5M6 5h13v13"/></g>
+  <text x="111.5" y="25" font-size="15">ResearchGate</text>
+</g>
+<g class="key" id="linkedin">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 19 19 5M6 5h13v13"/></g>
+  <text x="111.5" y="25" font-size="15">LinkedIn</text>
+</g>
+<g class="key" id="sciprofiles">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 19 19 5M6 5h13v13"/></g>
+  <text x="111.5" y="25" font-size="15">SciProfiles</text>
+</g>
+<g class="key" id="model">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 19 19 5M6 5h13v13"/></g>
+  <text x="111.5" y="25" font-size="15">Model card</text>
+</g>
+<g class="key" id="repos">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 19 19 5M6 5h13v13"/></g>
+  <text x="111.5" y="25" font-size="14">All repositories</text>
+</g>
+<g class="key" id="polaris">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 19 19 5M6 5h13v13"/></g>
+  <text x="111.5" y="25" font-size="15">POLARIS</text>
+</g>
+<g class="key" id="cyber">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 19 19 5M6 5h13v13"/></g>
+  <text x="111.5" y="25" font-size="15">CyberGuard</text>
+</g>
+<g class="key" id="rooh">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 19 19 5M6 5h13v13"/></g>
+  <text x="111.5" y="25" font-size="15">RoohVerse</text>
+</g>
+<g class="key" id="bib">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 19 19 5M6 5h13v13"/></g>
+  <text x="111.5" y="25" font-size="15">BibTeX</text>
+</g>
+<g class="key" id="ssrn">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 19 19 5M6 5h13v13"/></g>
+  <text x="111.5" y="25" font-size="15">SSRN</text>
+</g>
+<g class="key" id="osf">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 19 19 5M6 5h13v13"/></g>
+  <text x="111.5" y="25" font-size="15">OSF</text>
+</g>
+<g class="key" id="zenodo">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 19 19 5M6 5h13v13"/></g>
+  <text x="111.5" y="25" font-size="15">Zenodo</text>
+</g>
+<g class="key" id="email">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 19 19 5M6 5h13v13"/></g>
+  <text x="111.5" y="25" font-size="15">Email me</text>
+</g>
+<g class="key" id="agency">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 19 19 5M6 5h13v13"/></g>
+  <text x="111.5" y="25" font-size="15">ASMH Africa</text>
+</g>
+<g class="key" id="wipo">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 19 19 5M6 5h13v13"/></g>
+  <text x="111.5" y="25" font-size="15">WIPO Academy</text>
+</g>
+<g class="key" id="scilit">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 19 19 5M6 5h13v13"/></g>
+  <text x="111.5" y="25" font-size="15">Scilit</text>
+</g>
+<g class="key" id="noor">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 19 19 5M6 5h13v13"/></g>
+  <text x="111.5" y="25" font-size="15">Noor Publishing</text>
+</g>
+<g class="key" id="amazon">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 19 19 5M6 5h13v13"/></g>
+  <text x="111.5" y="25" font-size="15">Amazon Music</text>
+</g>
+<g class="key" id="lan">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 19 19 5M6 5h13v13"/></g>
+  <text x="111.5" y="25" font-size="15">Lanfrica</text>
+</g>
+<g class="key" id="arid">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 19 19 5M6 5h13v13"/></g>
+  <text x="111.5" y="25" font-size="15">ARID</text>
+</g>
+<g class="key" id="hsoub">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 19 19 5M6 5h13v13"/></g>
+  <text x="111.5" y="25" font-size="15">Hsoub I/O</text>
+</g>
+<g class="key" id="medium">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 19 19 5M6 5h13v13"/></g>
+  <text x="111.5" y="25" font-size="15">Medium</text>
+</g>
+<g class="key" id="train">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 19 19 5M6 5h13v13"/></g>
+  <text x="111.5" y="25" font-size="15">TryHackMe</text>
+</g>
+<g class="key" id="leetcode">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 19 19 5M6 5h13v13"/></g>
+  <text x="111.5" y="25" font-size="15">LeetCode</text>
+</g>
+<g class="key" id="htb">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 19 19 5M6 5h13v13"/></g>
+  <text x="111.5" y="25" font-size="15">Hack The Box</text>
+</g>
+<g class="key" id="more">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 19 19 5M6 5h13v13"/></g>
+  <text x="111.5" y="25" font-size="15">View record</text>
+</g>
+<g class="key" id="researchcv">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 19 19 5M6 5h13v13"/></g>
+  <text x="111.5" y="25" font-size="15">Research CV</text>
+</g>
+<g class="key" id="preprint">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 19 19 5M6 5h13v13"/></g>
+  <text x="111.5" y="25" font-size="15">Read preprint</text>
+</g>
+<g class="key" id="source">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 19 19 5M6 5h13v13"/></g>
+  <text x="111.5" y="25" font-size="15">Source code</text>
+</g>
+<g class="key" id="sw">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 19 19 5M6 5h13v13"/></g>
+  <text x="111.5" y="25" font-size="15">Software record</text>
+</g>
+<g class="key" id="repository">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 19 19 5M6 5h13v13"/></g>
+  <text x="111.5" y="25" font-size="15">Repository</text>
+</g>
+<g class="key" id="download">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 19 19 5M6 5h13v13"/></g>
+  <text x="111.5" y="25" font-size="15">Professional CV</text>
+</g>
+<g class="key" id="article">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 19 19 5M6 5h13v13"/></g>
+  <text x="111.5" y="25" font-size="15">Read article</text>
+</g>
+<g class="fallback" id="default">
+  <g class="mark" transform="translate(10 10.5) scale(.79)"><path d="M5 19 19 5M6 5h13v13"/></g>
+  <text x="111.5" y="25" font-size="15">Open</text>
+</g>
+</svg>
