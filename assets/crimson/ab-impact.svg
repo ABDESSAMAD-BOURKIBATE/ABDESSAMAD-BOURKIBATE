@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 250 170" width="250" height="170" role="img">
+<title>Research impact · 27 December 2026</title>
+<defs>
+ <linearGradient id="ruby" x2=".56" y2="1"><stop stop-color="#ff4631"/><stop offset=".55" stop-color="#e40b08"/><stop offset="1" stop-color="#980407"/></linearGradient>
+ <linearGradient id="hot" x2=".6" y2="1"><stop stop-color="#ff6850"/><stop offset="1" stop-color="#e10d0e"/></linearGradient>
+ <radialGradient id="aura"><stop stop-color="#f71b0d" stop-opacity=".21"/><stop offset="1" stop-color="#f40702" stop-opacity="0"/></radialGradient>
+<g id="i-cite" fill="url(#ruby)" stroke-linejoin="round">
+  <path d="M6 34Q6 16 29 8l3 8q-15 6-15 17h14v26H6ZM41 34Q41 16 64 8l3 8q-15 6-15 17h14v26H41Z" stroke="#ff4736" stroke-width="1.4"/>
+  <path d="M8 35h21v3H8Zm35 0h21v3H43Z" fill="#ff7054"/>
+</g>
+<g id="i-reads" stroke-linejoin="round">
+  <path d="M5 15q18-3 31 6 13-9 31-6v42q-19-3-31 6-12-9-31-6Z" fill="#a50506" stroke="url(#hot)" stroke-width="2"/>
+  <path d="M10 9q15-1 26 8 11-9 26-8v42q-15-1-26 8-11-9-26-8Z" fill="url(#ruby)"/>
+  <path d="M36 17q11-9 26-8v42q-15-1-26 8Z" fill="url(#hot)"/>
+  <path d="M16 21q8 0 13 4m-13 5q8 0 13 4m-13 5q8 0 13 4m14-18q5-4 13-4m-13 13q5-4 13-4m-13 13q5-4 13-4" stroke="white" stroke-width="2.7" fill="none" stroke-linecap="round"/>
+</g>
+<g id="i-deposits" fill="url(#ruby)" stroke-linejoin="round">
+  <path d="m5 46 31 16 31-16v8L36 70 5 54ZM5 32l31 16 31-16v8L36 56 5 40Z"/>
+  <path d="m5 24 31-17 31 17-31 17Z" stroke="#ff5443" stroke-width="1.8" fill="url(#hot)"/>
+  <path d="m24 23 9 5 15-9" fill="none" stroke="white" stroke-width="3.7" stroke-linecap="round"/>
+</g>
+</defs>
+<style>
+  .award{display:none}.award:target{display:inline}
+  text{font-family:'Segoe UI',Arial,sans-serif;text-anchor:middle}
+  .dark{fill:#f2f5f9}.light{fill:#192431}
+  .dark .figure{fill:#ff4133}.light .figure{fill:#aa0808}
+  .figure{font-weight:750;letter-spacing:-1.3px;font-size:36px}
+  .caption{font-weight:600;font-size:19.5px}
+
+@media (prefers-reduced-motion:no-preference) {
+ .halo{animation:pulse 5s ease-in-out infinite}
+ @keyframes pulse{0%,100%{opacity:.6}50%{opacity:1}}
+}
+</style>
+<g class="award dark" id="cite-dark"><ellipse class="halo" fill="url(#aura)" cx="125" cy="47" rx="70" ry="49"/><use xlink:href="#i-cite" x="89" y="9"/><text class="figure" x="125" y="116">2</text><text class="caption" x="125" y="147">Citing studies</text></g>
+<g class="award dark" id="reads-dark"><ellipse class="halo" fill="url(#aura)" cx="125" cy="47" rx="70" ry="49"/><use xlink:href="#i-reads" x="89" y="9"/><text class="figure" x="125" y="116">639</text><text class="caption" x="125" y="147">ResearchGate reads</text></g>
+<g class="award dark" id="deposits-dark"><ellipse class="halo" fill="url(#aura)" cx="125" cy="47" rx="70" ry="49"/><use xlink:href="#i-deposits" x="89" y="9"/><text class="figure" x="125" y="116">3</text><text class="caption" x="125" y="147">Zenodo deposits</text></g>
+<g class="award light" id="cite-light"><ellipse class="halo" fill="url(#aura)" cx="125" cy="47" rx="70" ry="49"/><use xlink:href="#i-cite" x="89" y="9"/><text class="figure" x="125" y="116">2</text><text class="caption" x="125" y="147">Citing studies</text></g>
+<g class="award light" id="reads-light"><ellipse class="halo" fill="url(#aura)" cx="125" cy="47" rx="70" ry="49"/><use xlink:href="#i-reads" x="89" y="9"/><text class="figure" x="125" y="116">639</text><text class="caption" x="125" y="147">ResearchGate reads</text></g>
+<g class="award light" id="deposits-light"><ellipse class="halo" fill="url(#aura)" cx="125" cy="47" rx="70" ry="49"/><use xlink:href="#i-deposits" x="89" y="9"/><text class="figure" x="125" y="116">3</text><text class="caption" x="125" y="147">Zenodo deposits</text></g>
+</svg>
