@@ -11,6 +11,8 @@
     <feComposite in="tone" in2="selection" operator="in" result="tinted"/>
     <feComposite in="tinted" in2="SourceGraphic" operator="over"/>
   </filter>
+  <filter id="halo" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="13"/></filter>
+  <filter id="soft" x="-12%" y="-100%" width="124%" height="300%" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#ff1606" flood-opacity=".52"/></filter>
 </defs>
 <style>
   text{font-family:'Segoe UI',Arial,sans-serif}
@@ -21,12 +23,13 @@
   }
   @keyframes write{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
 </style>
-<text class="label" x="46" y="51" font-size="17" fill="#ff3f32">CYBERSECURITY / SOFTWARE / APPLIED RESEARCH</text>
+<text class="label" x="46" y="51" font-size="17" fill="#4ddf65">CYBERSECURITY / SOFTWARE / APPLIED RESEARCH</text>
 <svg x="32" y="88" width="509" height="93" viewBox="32 88 509 93" overflow="hidden"><g class="first" clip-path="url(#first)"><use xlink:href="#portrait"/></g></svg>
 <svg x="32" y="182" width="509" height="98" viewBox="32 182 509 98" overflow="hidden"><g class="last" clip-path="url(#last)"><use xlink:href="#portrait"/></g></svg>
-<text x="46" y="347" font-size="38" font-weight="700" letter-spacing="-.6" fill="#ff3f32">Secure systems. Thoughtful software.</text>
+<text x="46" y="347" font-size="38" font-weight="700" letter-spacing="-.6" fill="#ff392c" filter="url(#soft)">Secure systems. Thoughtful software.</text>
 <text x="47" y="407" font-size="27" font-weight="650" fill="#edf1fa">Eng. Abdessamad Bourkibate</text>
-<text x="47" y="447" font-size="25" font-weight="500" fill="#abb9cb">AI &amp; EdTech  ·  Share'In Holding  ·  Morocco</text>
-<text class="label" x="47" y="506" font-size="15" fill="#abb9cb">PRIVACY ENGINEERING / RELIABLE ML / DIGITAL ETHICS</text>
+<text x="47" y="447" font-size="25" font-weight="500" fill="#d8e2e5">AI &amp; EdTech  ·  Share'In Holding  ·  Morocco</text>
+<text class="label" x="47" y="506" font-size="15" fill="#4ddf65">PRIVACY ENGINEERING / RELIABLE ML / DIGITAL ETHICS</text>
+<circle cx="1125" cy="298" r="215" fill="none" stroke="#f11208" stroke-width="18" opacity=".58" filter="url(#halo)"/>
 <g clip-path="url(#portraitArea)"><use xlink:href="#portrait" filter="url(#ring)"/></g>
 </svg>
